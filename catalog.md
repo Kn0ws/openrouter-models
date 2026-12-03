@@ -1,20 +1,20 @@
-# OpenRouter モデルカタログ（全721モデル）
+# OpenRouter モデルカタログ（全726モデル）
 
-- 取得日時: 2026-12-02T06:38:30
-- プロバイダ数: 97 / 無料枠あり: 23
+- 取得日時: 2026-12-03T06:39:43
+- プロバイダ数: 98 / 無料枠あり: 29
 
 ## プロバイダ別サマリ
 
 | Provider | モデル数 | 最安入力($/1M) | 最高入力($/1M) | 最大Context |
 |---|--:|--:|--:|--:|
-| openai | 124 | 0.01 | 100.00 | 1,050,000 |
+| openai | 119 | 0.01 | 100.00 | 1,050,000 |
 | google | 63 | 0.00 | 266.67 | 1,048,576 |
-| qwen | 55 | 0.00 | 20.00 | 1,024,000 |
+| qwen | 57 | 0.00 | 30.00 | 1,024,000 |
 | mistralai | 33 | 0.02 | 66.67 | 1,048,576 |
 | anthropic | 31 | 0.05 | 15.00 | 1,000,000 |
-| z-ai | 20 | 0.01 | 1.68 | 1,048,576 |
+| z-ai | 21 | 0.01 | 1.68 | 1,048,576 |
+| deepseek | 18 | 0.02 | 0.89 | 1,048,576 |
 | recraft | 17 | 0.00 | 0.00 | 65,536 |
-| deepseek | 17 | 0.02 | 0.89 | 1,048,576 |
 | nvidia | 16 | 0.00 | 16.67 | 1,048,576 |
 | x-ai | 15 | 0.00 | 27.78 | 2,000,000 |
 | microsoft | 14 | 0.04 | 360,000.00 | 32,768 |
@@ -22,22 +22,22 @@
 | minimax | 12 | 0.00 | 100.00 | 1,048,576 |
 | meta | 12 | 0.00 | 50.00 | 1,048,576 |
 | cohere | 12 | 0.00 | 2.50 | 256,000 |
+| bytedance-seed | 11 | 0.00 | 20.00 | 262,144 |
 | elevenlabs | 11 | 40.00 | 80.00 | 0 |
-| bytedance-seed | 10 | 0.00 | 20.00 | 262,144 |
 | amazon | 9 | 0.02 | 2.50 | 1,048,576 |
+| fish-audio | 9 | 0.00 | 100.00 | 0 |
 | heygen | 9 | 0.00 | 15.00 | 262,144 |
 | tencent | 9 | 0.00 | 0.83 | 1,048,576 |
 | black-forest-labs | 9 | 0.00 | 0.00 | 67,344 |
 | mongodb | 9 | 0.02 | 0.12 | 32,000 |
-| moonshotai | 8 | 0.15 | 2.28 | 1,048,576 |
 | liquid | 7 | 0.00 | 0.08 | 262,144 |
-| fish-audio | 7 | 0.00 | 100.00 | 0 |
+| moonshotai | 7 | 0.15 | 2.28 | 1,048,576 |
 | meta-llama | 7 | 0.02 | 0.72 | 1,310,720 |
-| upstage | 6 | 0.01 | 0.15 | 524,288 |
 | bytedance | 6 | 0.00 | 0.10 | 128,000 |
 | aion-labs | 6 | 0.70 | 3.00 | 262,144 |
 | ~google | 5 | 1.50 | 4.00 | 1,048,576 |
 | inclusionai | 5 | 0.02 | 0.50 | 1,048,576 |
+| upstage | 5 | 0.01 | 0.15 | 524,288 |
 | thinkingmachines | 5 | 0.03 | 1.00 | 1,048,576 |
 | baseten | 5 | 0.01 | 0.10 | 135,168 |
 | morph | 5 | 0.04 | 0.90 | 262,144 |
@@ -48,31 +48,34 @@
 | xiaomi | 4 | 0.10 | 4.35 | 1,048,576 |
 | nace-ai | 4 | 0.04 | 0.06 | 262,144 |
 | cloudflare | 4 | 0.02 | 0.19 | 65,537 |
+| ~perplexity | 4 | 0.00 | 0.02 | 262,144 |
 | respan | 4 | 0.00 | 0.02 | 131,072 |
 | krea | 4 | 0.00 | 0.00 | 65,536 |
+| ~deepseek | 4 | 0.02 | 0.30 | 1,048,576 |
 | sakana | 4 | 0.95 | 5.00 | 1,000,000 |
 | alibaba | 4 | 0.00 | 0.00 | 0 |
 | ~anthropic | 4 | 0.10 | 8.00 | 1,000,000 |
-| stepfun | 3 | 0.20 | 1.00 | 1,000,000 |
 | assemblyai | 3 | 15.00 | 83.33 | 0 |
-| ~deepseek | 3 | 0.02 | 0.10 | 1,048,576 |
+| ~z-ai | 3 | 0.04 | 1.20 | 1,048,576 |
 | deepgram | 3 | 30.00 | 71.67 | 0 |
 | intfloat | 3 | 0.01 | 0.01 | 512 |
 | baai | 3 | 0.01 | 0.01 | 8,194 |
 | thedrummer | 3 | 0.30 | 0.55 | 1,024,000 |
 | ~moonshotai | 2 | 0.15 | 0.24 | 1,048,576 |
+| stepfun | 2 | 0.20 | 1.00 | 1,000,000 |
 | baidu | 2 | 0.00 | 1.13 | 1,024,000 |
+| particle-ai | 2 | 0.00 | 0.07 | 1,048,576 |
 | ~liquid | 2 | 0.02 | 0.04 | 65,536 |
-| ~perplexity | 2 | 0.01 | 0.02 | 262,144 |
 | prism-ml | 2 | 0.07 | 0.08 | 262,144 |
 | typesafe | 2 | 0.04 | 0.04 | 262,144 |
 | perceptron | 2 | 0.15 | 0.15 | 36,864 |
 | inference-net | 2 | 0.03 | 0.05 | 128,000 |
-| ~z-ai | 2 | 0.04 | 0.40 | 1,048,576 |
 | runway | 2 | 0.00 | 0.00 | 0 |
 | rekaai | 2 | 0.10 | 0.10 | 65,536 |
 | relace | 2 | 0.85 | 1.00 | 256,000 |
 | thenlper | 2 | 0.01 | 0.01 | 512 |
+| ~recursive | 1 | 0.00 | 0.00 | 262,144 |
+| recursive | 1 | 0.00 | 0.00 | 262,144 |
 | antdigital | 1 | 0.00 | 0.00 | 32,768 |
 | radixark | 1 | 0.15 | 0.15 | 262,144 |
 | speechify | 1 | 11.25 | 11.25 | 0 |
@@ -82,8 +85,6 @@
 | moondream | 1 | 16.67 | 16.67 | 0 |
 | motif-technologies | 1 | 0.30 | 0.30 | 262,144 |
 | tbc | 1 | 0.00 | 0.00 | 0 |
-| particle-ai | 1 | 0.07 | 0.07 | 1,048,576 |
-| recursive | 1 | 0.00 | 0.00 | 262,144 |
 | elorian | 1 | 0.60 | 0.60 | 262,144 |
 | reflection | 1 | 0.25 | 0.25 | 1,048,576 |
 | togethercomputer | 1 | 0.04 | 0.04 | 32,768 |
@@ -248,13 +249,13 @@ Wan 3.0 Prime is a fast-mode variant of [Wan 3.0](https://openrouter.ai/alibaba/
 
 - **ID**: `amazon/ergo-1.0`
 - **Provider**: amazon
-- **Context**: 1.04858M (1,048,576) tok / max出力 32,768 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 131,072 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $1.00/1M · 出力 $3.00/1M · キャッシュ読 $0.03/1M
-- **Capabilities**: JSON mode, Reasoning(思考), Reasoning出力, Seed固定
+- **Pricing**: 入力 $0.9/1M · 出力 $2.70/1M · キャッシュ読 $0.027/1M
+- **Capabilities**: Function calling, Tool choice, JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-12-01
 - **HF**: `Amazon-FMR/Ergo`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, repetition_penalty, top_k, min_p, seed, response_format
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, seed, top_k, min_p, logit_bias, response_format, repetition_penalty, tools, tool_choice
 
 Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights are open, so you can download, self-host and fine-tune it.
 
@@ -1222,7 +1223,7 @@ UI-TARS-1.5 is a multimodal vision-language agent optimized for GUI-based enviro
 
 This model achieves state-of-the-art results on a range of interactive and grounding benchmarks, including OSworld, WebVoyager, AndroidWorld, and ScreenSpot. It also demonstrates perfect task completion across diverse Poki games and outperforms prior models in Minecraft agent tasks. UI-TARS-1.5 supports thought decomposition during inference and shows strong …
 
-### ▎bytedance-seed（10）
+### ▎bytedance-seed（11）
 
 #### ByteDance Seed: Seed 2.1 Turbo
 
@@ -1273,6 +1274,17 @@ Seed-2.0-mini targets latency-sensitive, high-concurrency, and cost-sensitive sc
 - **登録日**: 2026-09-25
 
 Seed Audio 1.0 is ByteDance Seed's non-streaming audio generation model. It produces speech and other audio from a natural-language text prompt that can describe the desired voice, tone, and sound effects, optionally guided by a Seed speaker ID or a reference audio clip for voice cloning. Output is limited to 120 seconds per request and is billed per second of generated audio. Suited to audiobooks, voiceovers, games, and similar workloads.
+
+#### ByteDance Seed: Seed Audio 1.5
+
+- **ID**: `bytedance-seed/seed-audio-1-5`
+- **Provider**: bytedance-seed
+- **Context**: — tok
+- **Modality**: text->speech  (in: text → out: speech)
+- **Pricing**: 入力 無料/1M · 出力 $2,500.00/1M · Audio Output $0.0025/minute
+- **登録日**: 2026-12-02
+
+Seed Audio 1.5 is ByteDance Seed's audio generation model. From a natural-language text prompt it produces speech, sound effects, and background music in a single request, with timestamp-level control over each. Voice and style can be guided by a preset Seed voice, up to three reference audio clips for voice cloning, or a reference image. It supports 33 languages and up to six minutes of audio per request, with MP3 or PCM output. Suited to audiobooks, voiceovers, games, and similar workloads.
 
 #### ByteDance Seed: Seed-TTS 3.0
 
@@ -1634,7 +1646,7 @@ Flux TTS is a text-to-speech model from Deepgram. It is suited for natural, expr
 
 Deepgram Nova-3 general-purpose speech-to-text model with monolingual and multilingual transcription support.
 
-### ▎deepseek（17）
+### ▎deepseek（18）
 
 #### DeepSeek: DeepSeek V3
 
@@ -1756,7 +1768,7 @@ The model was trained under conditions aligned with V3.1-Terminus to enable dire
 - **Provider**: deepseek
 - **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.025/1M · 出力 $0.225/1M · キャッシュ読 $0.025/1M
+- **Pricing**: 入力 $0.07/1M · 出力 $0.5/1M · キャッシュ読 $0.04/1M
 - **Capabilities**: Function calling, Tool choice, JSON mode, Reasoning(思考), Reasoning出力
 - **登録日**: 2026-04-24
 - **HF**: `deepseek-ai/DeepSeek-V4-Flash`
@@ -1770,13 +1782,13 @@ The model includes hybrid attention for efficient long-context processing. Reaso
 
 - **ID**: `deepseek/deepseek-v4-flash-0731`
 - **Provider**: deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 384,000 tok
 - **Modality**: text->text  (in: text → out: text)
 - **Pricing**: 入力 $0.0456/1M · 出力 $0.27/1M · キャッシュ読 $0.035/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-07-31
 - **HF**: `deepseek-ai/DeepSeek-V4-Flash-0731`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, min_p, frequency_penalty, presence_penalty, repetition_penalty, stop, seed, max_tokens, logit_bias, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, top_k, seed, structured_outputs, response_format, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls, reasoning_effort, repetition_penalty
 
 DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows. This is the GA release of DeepSeek V4 Flash.
 
@@ -1832,7 +1844,7 @@ Built on the same architecture as DeepSeek V4 Flash, it introduces a hybrid atte
 - **Provider**: deepseek
 - **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.0999/1M · 出力 $4.40/1M · キャッシュ読 $0.0999/1M
+- **Pricing**: 入力 $0.2475/1M · 出力 $4.40/1M · キャッシュ読 $0.25/1M
 - **Capabilities**: Function calling, Tool choice, JSON mode, Reasoning(思考), Reasoning出力
 - **登録日**: 2026-08-12
 - **HF**: `deepseek-ai/DeepSeek-V4-Pro-0813`
@@ -1846,7 +1858,7 @@ DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. Th
 - **Provider**: deepseek
 - **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.051/1M · 出力 $0.567/1M · キャッシュ読 $0.018/1M
+- **Pricing**: 入力 $0.051/1M · 出力 $0.48/1M · キャッシュ読 $0.018/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-09-10
 - **HF**: `deepseek-ai/DeepSeek-V4.1-Flash`
@@ -1866,7 +1878,7 @@ It is suited for coding, terminal, and computer-use agents, along with long-hori
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-10-17
 - **HF**: `deepseek-ai/DeepSeek-V4.1-Flash-1017`
-- **対応パラメータ**: reasoning, include_reasoning, frequency_penalty, max_tokens, presence_penalty, seed, stop, temperature, top_k, top_p, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
+- **対応パラメータ**: reasoning, include_reasoning, frequency_penalty, max_tokens, presence_penalty, seed, stop, temperature, top_k, top_p, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, strict_tool_schemas
 
 DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative to the model's total size. Image understanding is native to the architecture, with visual and text embeddings trained jointly from the start of pre-training rather than added afterward as in the earlier experimental [V4 Flash Vision …
 
@@ -1880,7 +1892,21 @@ DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs
 - **登録日**: 2026-10-17
 - **HF**: `deepseek-ai/DeepSeek-V4.1-Flash-1017`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, top_k, repetition_penalty, logit_bias, min_p, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, top_k, repetition_penalty, logit_bias, min_p, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, strict_tool_schemas
+
+DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative to the model's total size. Image understanding is native to the architecture, with visual and text embeddings trained jointly from the start of pre-training rather than added afterward as in the earlier experimental [V4 Flash Vision …
+
+#### DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)
+
+- **ID**: `deepseek/deepseek-v4.1-flash-1017:tee`
+- **Provider**: deepseek
+- **Context**: 1.04858M (1,048,576) tok
+- **Modality**: text+image->text  (in: text,image → out: text)
+- **Pricing**: 入力 $0.3/1M · 出力 $1.20/1M · キャッシュ読 $0.006/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs
+- **登録日**: 2026-10-17
+- **HF**: `deepseek-ai/DeepSeek-V4.1-Flash-1017`
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
 
 DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative to the model's total size. Image understanding is native to the architecture, with visual and text embeddings trained jointly from the start of pre-training rather than added afterward as in the earlier experimental [V4 Flash Vision …
 
@@ -2053,7 +2079,7 @@ Glimpse is a multimodal visual reasoning model from Elorian, built for visual un
 
 Ember-1 is a specialized reasoning model from Fireworks Research, built on [Kimi K3](https://openrouter.ai/moonshotai/kimi-k3). It is designed to make every token go further: it produces shorter reasoning traces, using roughly 40% fewer tokens than the base model while maintaining comparable quality across Fireworks' evaluations. It is suited for coding, knowledge work, and agentic workflows where reasoning cost and latency matter.
 
-### ▎fish-audio（7）
+### ▎fish-audio（9）
 
 #### Fish Audio: Drama 3
 
@@ -2112,6 +2138,17 @@ S2.1 Pro is a production-oriented text-to-speech model from Fish Audio. It is su
 
 S2.1 Pro Free is the no-cost variant of Fish Audio S2.1 Pro, intended for testing, prototyping, and low-volume applications. It provides the same synthesis capabilities without production latency or availability guarantees.
 
+#### Fish Audio: S3 Pro (free)
+
+- **ID**: `fish-audio/s3-pro:free`
+- **Provider**: fish-audio
+- **Context**: — tok
+- **Modality**: text->speech  (in: text → out: speech)
+- **Pricing**: 入力 無料/1M · 出力 無料/1M  🆓
+- **登録日**: 2026-11-30
+
+S3 Pro is Fish Audio's flagship text-to-speech model for low-latency voice agents, with improved naturalness, accuracy and multilingual support over S2.1 Pro.
+
 #### Fish Audio: Transcribe 1
 
 - **ID**: `fish-audio/transcribe-1`
@@ -2133,6 +2170,17 @@ Transcribe 1 is a speech-to-text model from Fish Audio. It is suited for audio t
 - **登録日**: 2026-09-24
 
 Transcribe 1 Pro is a speech-to-text model from Fish Audio tuned for interviews, meetings, and podcasts. It labels speakers with inline `speaker` markers, preserves emotion and vocal-event cues such as `[laughter]`, detects language automatically, and can return timestamped word-level segments.
+
+#### Fish Audio: Transcribe 2 Pro (free)
+
+- **ID**: `fish-audio/transcribe-2-pro:free`
+- **Provider**: fish-audio
+- **Context**: — tok
+- **Modality**: audio->transcription  (in: audio → out: transcription)
+- **Pricing**: 入力 無料/1M · 出力 無料/1M  🆓
+- **登録日**: 2026-12-01
+
+Transcribe 2 Pro is Fish Audio's next-generation speech-to-text model, with improved accuracy and multilingual support over Transcribe 1 Pro.
 
 ### ▎google（63）
 
@@ -2774,7 +2822,7 @@ Nano Banana 2.1 (Gemini Nano Banana 2.1) is Google's image generation and editin
 - **Provider**: google
 - **Context**: 131K (131,072) tok / max出力 65,536 tok
 - **Modality**: text+image+video->text+video  (in: text,image,video → out: text,video)
-- **Pricing**: 入力 $1.50/1M · 出力 $9.00/1M · Web検索 $0.014 · Video (with audio) $0.0337925〜$0.30408/second
+- **Pricing**: 入力 $1.50/1M · 出力 $9.00/1M · Web検索 $0.014 · Video (with audio) $0.023172〜$0.208512/second
 - **Capabilities**: Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-11-04
 - **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, seed
@@ -3090,7 +3138,7 @@ Try Turbo in the [HeyGen playground](https://platform.heygen.com/models/heygen-d
 - **Provider**: heygen
 - **Context**: — tok
 - **Modality**: text+image+audio+video->video  (in: text,image,audio,video → out: video)
-- **Pricing**: 入力 無料/1M · 出力 無料/1M · Video Output $0.01〜$0.05/second · Video Output (over 15 s) $0.045〜$0.105/second · Reference-to-Video Output $0.035〜$0.09/second · Reference-to-Video Output (over 15 s) $0.07〜$0.18/second · Reference Image Input (after first 2) $0.02/image
+- **Pricing**: 入力 無料/1M · 出力 無料/1M · Video Output $0.02〜$0.075/second · Video Output (over 15 s) $0.02〜$0.075/second · Reference-to-Video Output $0.025〜$0.095/second · Reference-to-Video Output (over 15 s) $0.025〜$0.095/second · Reference Image Input (after first 2) $0.04/image
 - **登録日**: 2026-09-30
 
 HeyGen Video is a general-purpose video generation model from HeyGen. It renders short clips with synthesized audio (dialogue, ambience, and sound effects) in a single call, working from a text prompt, from a first-frame image, or from a set of image, video, and audio references that the prompt can address directly. It is aimed at short-form business video with a lot of motion in frame: brand moments, product and equipment demos, and training or onboarding content.
@@ -4695,24 +4743,7 @@ voyage-multimodal-3.5 is a state-of-the-art multimodal embedding model capable o
 
 Parakeet Ultra is Moondream's post-trained version of NVIDIA's Parakeet TDT 0.6B v3 speech-to-text model, with the same architecture, tokenizer, and 0.6B parameters. It lowers word error rate on the Open ASR Leaderboard English sets (5.80% vs 6.26%) and the 25-language FLEURS set (9.55% vs 11.62%), with larger gains on noisy and long-form audio. Supports 25 European languages and returns transcribed text with segment and word timestamps.
 
-### ▎moonshotai（8）
-
-#### MoonshotAI: Kimi K2 0905
-
-- **ID**: `moonshotai/kimi-k2-0905`
-- **Provider**: moonshotai
-- **Context**: 262K (262,144) tok / max出力 98,304 tok
-- **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.6/1M · 出力 $2.50/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, logprobs, Seed固定
-- **Knowledge cutoff**: 2024-12-31T23:59:59.000Z
-- **登録日**: 2025-09-04
-- **HF**: `moonshotai/Kimi-K2-Instruct-0905`
-- **対応パラメータ**: response_format, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, seed, top_k, repetition_penalty, tools, tool_choice, structured_outputs, logprobs, top_logprobs
-
-Kimi K2 0905 is the September update of [Kimi K2 0711](moonshotai/kimi-k2). It is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32 billion active per forward pass. It supports long-context inference up to 256k tokens, extended from the previous 128k.
-
-This update improves agentic coding with higher accuracy and better generalization across scaffolds, and enhances frontend coding with more aesthetic and functional outputs for web, 3D, and related tasks. Kimi K2 is optimized for agentic capabilities, including advanced tool use, reasoning, and code synthesis. It excels across coding (LiveCodeBench, SWE-bench), …
+### ▎moonshotai（7）
 
 #### MoonshotAI: Kimi K2.5
 
@@ -5211,7 +5242,7 @@ Nemotron 3.5 Transcribe is an open-weight speech recognition model from NVIDIA, 
 
 Parakeet TDT 0.6B v3 is NVIDIA's 600M-parameter multilingual speech-to-text model built on the FastConformer-TDT architecture. Trained on the Granary dataset (670,000+ hours of audio), it supports automatic language detection across all official EU languages and achieves a 6.34% average word error rate on the HuggingFace Open ASR Leaderboard. Returns transcribed text with punctuation and segment timestamps.
 
-### ▎openai（124）
+### ▎openai（119）
 
 #### OpenAI: GPT-3.5 Turbo (older v0613)
 
@@ -5256,22 +5287,6 @@ This model offers four times the context length of gpt-3.5-turbo, allowing it to
 - **対応パラメータ**: temperature, top_p, max_completion_tokens, tools, tool_choice, stop, frequency_penalty, presence_penalty, seed, logit_bias, logprobs, top_logprobs, response_format
 
 OpenAI's flagship model, GPT-4 is a large-scale multimodal language model capable of solving difficult problems with greater accuracy than previous models due to its broader general knowledge and advanced reasoning capabilities. Training data: up to Sep 2021.
-
-#### OpenAI: GPT-4 Turbo (batch)
-
-- **ID**: `openai/gpt-4-turbo:batch`
-- **Provider**: openai
-- **Context**: 128K (128,000) tok / max出力 4,096 tok
-- **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $5.00/1M · 出力 $15.00/1M · Web検索 $0.01
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, logprobs, Seed固定
-- **Knowledge cutoff**: 2023-12-31T23:59:59.000Z
-- **登録日**: 2024-04-09
-- **対応パラメータ**: seed, max_tokens, response_format, structured_outputs, tools, tool_choice, frequency_penalty, logit_bias, logprobs, presence_penalty, stop, temperature, top_logprobs, top_p
-
-The latest GPT-4 Turbo model with vision capabilities. Vision requests can now use JSON mode and function calling.
-
-Training data: up to December 2023.
 
 #### OpenAI: GPT-4.1
 
@@ -5326,20 +5341,6 @@ GPT-4.1 Mini is a mid-sized model delivering performance competitive with GPT-4o
 - **Knowledge cutoff**: 2024-06-30T23:59:59.000Z
 - **登録日**: 2025-04-14
 - **対応パラメータ**: temperature, top_p, max_completion_tokens, tool_choice, tools, structured_outputs, response_format, seed
-
-For tasks that demand low latency, GPT‑4.1 nano is the fastest and cheapest model in the GPT-4.1 series. It delivers exceptional performance at a small size with its 1 million token context window, and scores 80.1% on MMLU, 50.3% on GPQA, and 9.8% on Aider polyglot coding – even higher than GPT‑4o mini. It’s ideal for tasks like classification or autocompletion.
-
-#### OpenAI: GPT-4.1 Nano (batch)
-
-- **ID**: `openai/gpt-4.1-nano:batch`
-- **Provider**: openai
-- **Context**: 1.04758M (1,047,576) tok / max出力 32,768 tok
-- **Modality**: text+image+file->text  (in: text,image,file → out: text)
-- **Pricing**: 入力 $0.05/1M · 出力 $0.2/1M · キャッシュ読 $0.0125/1M · Web検索 $0.01 · Web Search $0.01/1K calls
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Seed固定
-- **Knowledge cutoff**: 2024-06-30T23:59:59.000Z
-- **登録日**: 2025-04-14
-- **対応パラメータ**: seed, max_tokens, response_format, structured_outputs, tools, tool_choice, temperature, top_p
 
 For tasks that demand low latency, GPT‑4.1 nano is the fastest and cheapest model in the GPT-4.1 series. It delivers exceptional performance at a small size with its 1 million token context window, and scores 80.1% on MMLU, 50.3% on GPQA, and 9.8% on Aider polyglot coding – even higher than GPT‑4o mini. It’s ideal for tasks like classification or autocompletion.
 
@@ -6684,19 +6685,6 @@ GPT Chat Latest points to OpenAI's stable API alias `chat-latest` that always re
 
 For more info, see: https://developers.openai.com/api/docs/models/chat-latest
 
-#### OpenAI: GPT Image 1
-
-- **ID**: `openai/gpt-image-1`
-- **Provider**: openai
-- **Context**: 400K (400,000) tok
-- **Modality**: text+image->image  (in: text,image → out: image)
-- **Pricing**: 入力 $10.00/1M · 出力 $10.00/1M · キャッシュ読 $1.25/1M · Web検索 $0.01
-- **Capabilities**: Structured outputs(JSONスキーマ), JSON mode, Seed固定
-- **登録日**: 2026-06-24
-- **対応パラメータ**: seed, max_tokens, response_format, structured_outputs
-
-OpenAI's GPT Image 1 generates and edits images via the dedicated Images API. Features accurate text rendering, transparent backgrounds, and up to 16 reference images for edits.
-
 #### OpenAI: GPT Image 2
 
 - **ID**: `openai/gpt-image-2`
@@ -6863,26 +6851,6 @@ GPT Transcribe is a high-accuracy speech-to-text model from OpenAI. It is suited
 
 o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks. It also excels at technical writing and instruction-following. Use it to think through multi-step problems that involve analysis across text, code, and images.
 
-#### OpenAI: o3 Mini (batch)
-
-- **ID**: `openai/o3-mini:batch`
-- **Provider**: openai
-- **Context**: 200K (200,000) tok / max出力 100,000 tok
-- **Modality**: text+file->text  (in: text,file → out: text)
-- **Pricing**: 入力 $0.55/1M · 出力 $2.20/1M · キャッシュ読 $0.275/1M · Web検索 $0.01
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
-- **Knowledge cutoff**: 2023-10-31T23:59:59.000Z
-- **登録日**: 2025-01-31
-- **対応パラメータ**: reasoning, include_reasoning, seed, max_tokens, response_format, structured_outputs, tools, tool_choice
-
-OpenAI o3-mini is a cost-efficient language model optimized for STEM reasoning tasks, particularly excelling in science, mathematics, and coding.
-
-This model supports the `reasoning_effort` parameter, which can be set to "high", "medium", or "low" to control the thinking time of the model. The default is "medium". OpenRouter also offers the model slug `openai/o3-mini-high` to default the parameter to "high".
-
-The model features three adjustable reasoning effort levels and supports key developer capabilities including function calling, structured outputs, and streaming, though it does not include vision processing capabilities.
-
-The model demonstrates significant improvements over its …
-
 #### OpenAI: o3 Pro
 
 - **ID**: `openai/o3-pro`
@@ -6912,22 +6880,6 @@ Note that BYOK is required for this model. Set up here: https://openrouter.ai/se
 - **対応パラメータ**: reasoning, include_reasoning, structured_outputs, response_format, seed, max_tokens, tools, tool_choice
 
 o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks. It also excels at technical writing and instruction-following. Use it to think through multi-step problems that involve analysis across text, code, and images.
-
-#### OpenAI: o4 Mini (batch)
-
-- **ID**: `openai/o4-mini:batch`
-- **Provider**: openai
-- **Context**: 200K (200,000) tok / max出力 100,000 tok
-- **Modality**: text+image+file->text  (in: text,image,file → out: text)
-- **Pricing**: 入力 $0.55/1M · 出力 $2.20/1M · キャッシュ読 $0.1375/1M · Web検索 $0.01 · Web Search $0.01/1K calls
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
-- **Knowledge cutoff**: 2024-06-30T23:59:59.000Z
-- **登録日**: 2025-04-16
-- **対応パラメータ**: reasoning, include_reasoning, structured_outputs, response_format, seed, max_tokens, tools, tool_choice
-
-OpenAI o4-mini is a compact reasoning model in the o-series, optimized for fast, cost-efficient performance while retaining strong multimodal and agentic capabilities. It supports tool use and demonstrates competitive reasoning and coding performance across benchmarks like AIME (99.5% with Python) and SWE-bench, outperforming its predecessor o3-mini and even approaching o3 in some domains.
-
-Despite its smaller size, o4-mini exhibits high accuracy in STEM tasks, visual problem solving (e.g., MathVista, MMMU), and code editing. It is especially well-suited for high-throughput scenarios where latency or cost is critical. Thanks to its efficient architecture and refined reinforcement learning …
 
 #### OpenAI: Text Embedding 3 Large
 
@@ -7045,7 +6997,7 @@ Decisions Fast is Parallel's web-grounded Decisions model. Instead of generating
 
 It suits fact checks, entity screening, and classification that depend on current information rather than only on what the caller supplies. A request can carry up to 100 questions about the same state, with up to 32,000 tokens per question including the …
 
-### ▎particle-ai（1）
+### ▎particle-ai（2）
 
 #### Particle AI: Particle-1
 
@@ -7057,6 +7009,19 @@ It suits fact checks, entity screening, and classification that depend on curren
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-10-28
 - **対応パラメータ**: reasoning, include_reasoning, frequency_penalty, logprobs, max_tokens, min_p, presence_penalty, reasoning_effort, repetition_penalty, seed, stop, temperature, tool_choice, tools, top_k, top_logprobs, top_p, response_format, structured_outputs
+
+Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data engineering tasks, and is trained to complete them with substantially fewer reasoning and tool-call tokens while keeping accuracy close to its base model.
+
+#### Particle AI: Particle-1 (free)
+
+- **ID**: `particle-ai/particle-1:free`
+- **Provider**: particle-ai
+- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Modality**: text+image->text  (in: text,image → out: text)
+- **Pricing**: 入力 無料/1M · 出力 無料/1M  🆓
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
+- **登録日**: 2026-10-28
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, min_p, max_tokens, stop, seed, frequency_penalty, presence_penalty, repetition_penalty, reasoning_effort, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
 
 Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data engineering tasks, and is trained to complete them with substantially fewer reasoning and tool-call tokens while keeping accuracy close to its base model.
 
@@ -7305,7 +7270,7 @@ Bonsai 2 27B is a 27B-parameter reasoning model from PrismML derived from Qwen3.
 
 Ternary Bonsai 2 9B is PrismML’s compact, open-weight language model for conversational AI, reasoning, and tool use. Built on Qwen3.5, it uses ternary weights packed into 2 bits for efficient inference. It accepts text and image input. Its 262K-token context window supports long conversations and document-heavy workflows, with up to 64K output tokens per response.
 
-### ▎qwen（55）
+### ▎qwen（57）
 
 #### Qwen2.5 72B Instruct
 
@@ -7371,6 +7336,28 @@ Qwen-Audio-3.0-TTS Flash is Alibaba's fast, cost-efficient text-to-speech model,
 - **登録日**: 2026-07-23
 
 Qwen-Audio-3.0-TTS Plus is Alibaba's higher-quality text-to-speech model, generating spoken audio from text via the DashScope Speech Synthesizer API.
+
+#### Qwen: Qwen-Audio-3.1-TTS Flash
+
+- **ID**: `qwen/qwen-audio-3.1-tts-flash`
+- **Provider**: qwen
+- **Context**: — tok
+- **Modality**: text->speech  (in: text → out: speech)
+- **Pricing**: 入力 $0.23/1M · 出力 $1.87/1M
+- **登録日**: 2026-12-02
+
+Qwen-Audio-3.1-TTS Flash is a fast, cost-efficient text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, emotion and nonverbal tags, and a broad multilingual and dialect system voice catalog for voice broadcasting, audiobooks, and virtual assistants.
+
+#### Qwen: Qwen-Audio-3.1-TTS Plus
+
+- **ID**: `qwen/qwen-audio-3.1-tts-plus`
+- **Provider**: qwen
+- **Context**: — tok
+- **Modality**: text->speech  (in: text → out: speech)
+- **Pricing**: 入力 $30.00/1M · 出力 無料/1M · Characters $3e-05/M characters
+- **登録日**: 2026-12-02
+
+Qwen-Audio-3.1-TTS Plus is a higher-quality text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, SSML, and emotion tags for expressive voice broadcasting, audiobook narration, and virtual human applications.
 
 #### Qwen: Qwen Image 2.1 Pro
 
@@ -7985,7 +7972,7 @@ Qwen3.8 2.4T A95B is an open-weight sparse mixture-of-experts model from Qwen an
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-08-14
 - **HF**: `Qwen/Qwen3.8-27B`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, frequency_penalty, presence_penalty, repetition_penalty, stop, seed, max_tokens, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, frequency_penalty, presence_penalty, repetition_penalty, stop, seed, max_tokens, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, strict_tool_schemas
 
 Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be enabled or disabled.
 
@@ -7999,7 +7986,7 @@ Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suite
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-08-14
 - **HF**: `Qwen/Qwen3.8-27B`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, repetition_penalty, top_k, seed, min_p, logit_bias, response_format, structured_outputs, tools, tool_choice
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, repetition_penalty, top_k, seed, min_p, logit_bias, response_format, structured_outputs, tools, tool_choice, strict_tool_schemas
 
 Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be enabled or disabled.
 
@@ -8345,19 +8332,20 @@ Suited for everyday illustration work where output should be designed rather tha
 
 ### ▎recursive（1）
 
-#### Recursive: Flint (free)
+#### Recursive: Flint 1.1 (free)
 
-- **ID**: `recursive/flint-v1.0:free`
+- **ID**: `recursive/flint-v1.1:free`
 - **Provider**: recursive
 - **Context**: 262K (262,144) tok
 - **Modality**: text->text  (in: text → out: text)
 - **Pricing**: 入力 無料/1M · 出力 無料/1M  🆓
 - **Capabilities**: Function calling, JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
-- **登録日**: 2026-10-21
-- **HF**: `RecursiveSI/flint`
+- **Knowledge cutoff**: 2026-06-01T00:00:00.000Z
+- **登録日**: 2026-12-02
+- **HF**: `RecursiveSI/flint-v1.1`
 - **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, seed, tools, response_format, logprobs, top_logprobs
 
-Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited for investigating codebases, fixing bugs, implementing features, and writing tests.
+Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and cross-harness generalization over Flint 1.0, and is suited for investigating codebases, fixing bugs, implementing features, and writing tests.
 
 ### ▎reflection（1）
 
@@ -8861,7 +8849,7 @@ Riverflow 2.6 adds custom output dimensions: pass `size` as `WIDTHxHEIGHT` (up t
 
 Speechify's recommended streaming text-to-speech model, covering 48 languages including English under one model, with the language chosen per request.
 
-### ▎stepfun（3）
+### ▎stepfun（2）
 
 #### StepFun: Step 3.7 Flash
 
@@ -8893,22 +8881,6 @@ Designed for coding, agentic workflows, structured outputs, and long-context pro
 Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it delivers stronger performance in software engineering and professional knowledge work while using substantially fewer output tokens and reducing task costs.
 
 Step 5 also brings improved design capabilities to frontend development and interactive applications, alongside significant advances in scientific reasoning, cybersecurity, and AI research. It is designed for complex, long-running tasks that require reasoning, tool use, and iterative execution.
-
-#### StepFun: Step 5 Preview
-
-- **ID**: `stepfun/step-5-preview`
-- **Provider**: stepfun
-- **Context**: 262K (262,144) tok / max出力 32,768 tok
-- **Modality**: text+image+video->text  (in: text,image,video → out: text)
-- **Pricing**: 入力 $1.00/1M · 出力 $2.70/1M · キャッシュ読 $0.1/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
-- **登録日**: 2026-10-08
-- **HF**: `stepfun-ai/Step-5-Preview`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, repetition_penalty, top_k, min_p, seed, response_format, structured_outputs, tools, tool_choice
-
-Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional knowledge work, with particular strength in finance.
-
-It is designed for extended tasks that span large codebases and documents, using tools and refining results over multiple steps.
 
 ### ▎tbc（1）
 
@@ -9201,11 +9173,11 @@ Inkling Small is an open-weight multimodal mixture-of-experts model from Thinkin
 - **Context**: 131K (131,072) tok / max出力 32,768 tok
 - **Modality**: text->text  (in: text → out: text)
 - **Pricing**: 入力 $1.00/1M · 出力 $2.62/1M · キャッシュ読 $0.02/1M
-- **Capabilities**: Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
+- **Capabilities**: Reasoning(思考), Reasoning出力, Seed固定
 - **Knowledge cutoff**: 2024-07-31T23:59:59.000Z
 - **登録日**: 2025-07-08
 - **HF**: `tngtech/DeepSeek-TNG-R1T2-Chimera`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, repetition_penalty, top_k, min_p, seed, response_format, structured_outputs
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, repetition_penalty, top_k, min_p, seed
 
 DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI’s R1-0528, R1, and V3-0324 checkpoints with an Assembly-of-Experts merge. The tri-parent design yields strong reasoning performance while running roughly 20 % faster than the original R1 and more than 2× faster than R1-0528 under vLLM, giving a favorable cost-to-intelligence trade-off. The checkpoint supports contexts up to 60 k tokens in standard use (tested to ~130 k) and maintains consistent <think> token behaviour, making it suitable for long-context analysis, dialogue and other open-ended generation tasks.
 
@@ -9270,7 +9242,7 @@ Learn more in TypeSafe's docs: https://docs.typesafe.ai/models
 
 A recreation trial of the original MythoMax-L2-B13 but with updated models. #merge
 
-### ▎upstage（6）
+### ▎upstage（5）
 
 #### Upstage: Solar Decide
 
@@ -9307,22 +9279,7 @@ It is tuned for consistently fast response times in routing, classification, and
 - **登録日**: 2026-11-24
 - **対応パラメータ**: reasoning, include_reasoning, temperature, max_tokens, top_p, frequency_penalty, presence_penalty, parallel_tool_calls, response_format, tools, tool_choice, structured_outputs
 
-Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step up from Solar Mini 4 in agentic performance, aimed at agentic use cases where response speed and cost matter.
-
-When using BYOK with ZDR enforcement, the Console API key must belong to a ZDR-enabled Upstage organization. Contact Upstage to enable ZDR on your org.
-
-#### Upstage: Solar Mini 4
-
-- **ID**: `upstage/solar-mini4`
-- **Provider**: upstage
-- **Context**: 524K (524,288) tok / max出力 131,072 tok
-- **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.05/1M · 出力 $0.2/1M · キャッシュ読 $0.005/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
-- **登録日**: 2026-09-23
-- **対応パラメータ**: reasoning, include_reasoning, temperature, max_tokens, top_p, frequency_penalty, presence_penalty, parallel_tool_calls, response_format, structured_outputs, tools, tool_choice
-
-Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response speed and cost matter, with fluent Korean alongside strong English and Japanese, and support for long-context workloads.
+Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step up from Solar Mini 4 in agentic performance, aimed at agentic use cases where response speed and cost matter.
 
 When using BYOK with ZDR enforcement, the Console API key must belong to a ZDR-enabled Upstage organization. Contact Upstage to enable ZDR on your org.
 
@@ -9597,7 +9554,7 @@ Grok Voice TTS 1.0 is a text-to-speech model from SpaceXSI. It converts text int
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-09-21
 - **HF**: `XiaomiMiMo/MiMo-V2.6-Flash-RL`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, frequency_penalty, presence_penalty, repetition_penalty, stop, seed, max_tokens, response_format, structured_outputs, tools, tool_choice
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, frequency_penalty, presence_penalty, repetition_penalty, stop, seed, max_tokens, response_format, structured_outputs, tools, tool_choice, strict_tool_schemas
 
 MiMo-V2.6-Flash is an open-source foundation model developed by Xiaomi. Built on a Mixture-of-Experts architecture with 309B total parameters and 15B activated per token, it employs a hybrid attention mechanism for greater computational efficiency. The model features a 1M-token context window and native multimodal capabilities. Optimized for agentic workflows, it delivers strong performance across coding, visual, general, and research scenarios, excelling at complex, long-horizon tasks with robust generalization across a diverse range of agent harnesses.
 
@@ -9607,11 +9564,11 @@ MiMo-V2.6-Flash is an open-source foundation model developed by Xiaomi. Built on
 - **Provider**: xiaomi
 - **Context**: 1.04858M (1,048,576) tok / max出力 32,768 tok
 - **Modality**: text+image+audio+video->text  (in: text,image,audio,video → out: text)
-- **Pricing**: 入力 $0.5/1M · 出力 $1.00/1M · キャッシュ読 $0.05/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
+- **Pricing**: 入力 $0.25/1M · 出力 $0.5/1M · キャッシュ読 $0.025/1M
+- **Capabilities**: Function calling, Tool choice, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-11-23
 - **HF**: `XiaomiMiMo/MiMo-V2.6-Flash-MOPD`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, repetition_penalty, top_k, min_p, seed, response_format, tools, tool_choice, structured_outputs
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, repetition_penalty, top_k, min_p, seed, tools, tool_choice
 
 MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher on-policy distillation pass on top of the RL checkpoint that reduces repeated tool calls in agentic workflows, where the earlier checkpoint could reissue the same or near-identical calls without making progress.
 
@@ -9642,7 +9599,7 @@ MiMo-V2.6-Pro is the flagship foundation model developed by Xiaomi. Built at a s
 
 MiMo-V2.6-Pro-UltraSpeed is the fast speed edition of Xiaomi's flagship foundation model, MiMo-V2.6-Pro. Built from the same 1T MiMo-V2.6-Pro checkpoint, it matches the original model in quality while delivering roughly 10x the output speed. The model features a 1M-token context window and native multimodal capabilities. Optimized for agentic workflows, it delivers top-tier performance across coding, visual, general, and research scenarios, excelling at complex, long-horizon tasks with robust generalization across a diverse range of agent harnesses.
 
-### ▎z-ai（20）
+### ▎z-ai（21）
 
 #### Z.ai: GLM 4.5
 
@@ -9727,7 +9684,7 @@ GLM-4.6V is a large multimodal model designed for high-fidelity visual understan
 
 - **ID**: `z-ai/glm-4.7`
 - **Provider**: z-ai
-- **Context**: 204K (204,800) tok / max出力 16,384 tok
+- **Context**: 202K (202,752) tok / max出力 16,384 tok
 - **Modality**: text->text  (in: text → out: text)
 - **Pricing**: 入力 $0.4/1M · 出力 $1.75/1M · キャッシュ読 $0.08/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
@@ -9812,13 +9769,13 @@ Reasoning efforts `high` and `xhigh` are supported; `xhigh` maps to max reasonin
 
 - **ID**: `z-ai/glm-5.3`
 - **Provider**: z-ai
-- **Context**: 1.04858M (1,048,576) tok / max出力 131,072 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.0698/1M · 出力 $1.32/1M · キャッシュ読 $0.0703/1M
-- **Capabilities**: Function calling, Tool choice, JSON mode, Reasoning(思考), Reasoning出力, Seed固定
+- **Pricing**: 入力 $0.0697/1M · 出力 $1.40/1M · キャッシュ読 $0.0689/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-08-18
 - **HF**: `zai-org/GLM-5.3`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, seed, top_k, repetition_penalty, tools, tool_choice, response_format
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, min_p, frequency_penalty, presence_penalty, repetition_penalty, stop, seed, max_tokens, logit_bias, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, strict_tool_schemas
 
 GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves on GLM-5.2 in coding and in the balance between performance and token efficiency.
 
@@ -9849,6 +9806,20 @@ GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient
 - **登録日**: 2026-08-26
 - **HF**: `zai-org/GLM-5.3-Flash`
 - **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, top_k, repetition_penalty, logit_bias, min_p, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
+
+GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while reducing compute overhead.
+
+#### Z.ai: GLM 5.3 Flash (TEE)
+
+- **ID**: `z-ai/glm-5.3-flash:tee`
+- **Provider**: z-ai
+- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Modality**: text+image+video->text  (in: text,image,video → out: text)
+- **Pricing**: 入力 $0.08/1M · 出力 $0.5/1M · キャッシュ読 $0.012/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
+- **登録日**: 2026-08-26
+- **HF**: `zai-org/GLM-5.3-Flash`
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, min_p, frequency_penalty, presence_penalty, repetition_penalty, max_tokens, stop, seed, logit_bias, response_format, tools, tool_choice, logprobs, top_logprobs, structured_outputs
 
 GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while reducing compute overhead.
 
@@ -9905,7 +9876,7 @@ Reasoning is always on and cannot be disabled. Reasoning efforts `low`, `high`, 
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs
 - **登録日**: 2026-08-18
 - **HF**: `zai-org/GLM-5.3`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, top_k, repetition_penalty, logit_bias, min_p, response_format, structured_outputs, logprobs, top_logprobs, tools, tool_choice
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, top_k, repetition_penalty, logit_bias, min_p, response_format, structured_outputs, logprobs, top_logprobs, tools, tool_choice, strict_tool_schemas
 
 GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves on GLM-5.2 in coding and in the balance between performance and token efficiency.
 
@@ -9917,7 +9888,7 @@ Reasoning is always on and cannot be disabled. Reasoning efforts `low`, `high`, 
 - **Provider**: z-ai
 - **Context**: 1.04858M (1,048,576) tok / max出力 131,072 tok
 - **Modality**: text+image+video->text  (in: text,image,video → out: text)
-- **Pricing**: 入力 $0.4/1M · 出力 $2.46/1M · キャッシュ読 $0.0744/1M
+- **Pricing**: 入力 $1.20/1M · 出力 $4.00/1M · キャッシュ読 $0.1/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs
 - **登録日**: 2026-12-02
 - **HF**: `zai-org/GLM-5.4`
@@ -9992,7 +9963,7 @@ This model always redirects to the latest model in the Claude Opus family.
 
 This model always redirects to the latest model in the Claude Sonnet family.
 
-### ▎~deepseek（3）
+### ▎~deepseek（4）
 
 #### DeepSeek: DeepSeek Flash Latest
 
@@ -10003,7 +9974,20 @@ This model always redirects to the latest model in the Claude Sonnet family.
 - **Pricing**: 入力 $0.02/1M · 出力 $0.2/1M · キャッシュ読 $0.001/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-09-14
-- **対応パラメータ**: reasoning, include_reasoning, frequency_penalty, max_tokens, presence_penalty, seed, stop, temperature, top_k, top_p, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, min_p, repetition_penalty, logit_bias, reasoning_effort, parallel_tool_calls, max_completion_tokens
+- **対応パラメータ**: reasoning, include_reasoning, frequency_penalty, max_tokens, presence_penalty, seed, stop, temperature, top_k, top_p, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, strict_tool_schemas, min_p, repetition_penalty, logit_bias, reasoning_effort, parallel_tool_calls, max_completion_tokens
+
+This model always redirects to the latest model in the DeepSeek Flash family.
+
+#### DeepSeek: DeepSeek Flash Latest (TEE)
+
+- **ID**: `~deepseek/deepseek-flash-latest:tee`
+- **Provider**: ~deepseek
+- **Context**: 1.04858M (1,048,576) tok
+- **Modality**: text+image->text  (in: text,image → out: text)
+- **Pricing**: 入力 $0.3/1M · 出力 $1.20/1M · キャッシュ読 $0.006/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs
+- **登録日**: 2026-09-14
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
 
 This model always redirects to the latest model in the DeepSeek Flash family.
 
@@ -10013,7 +9997,7 @@ This model always redirects to the latest model in the DeepSeek Flash family.
 - **Provider**: ~deepseek
 - **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.0999/1M · 出力 $4.40/1M · キャッシュ読 $0.0999/1M
+- **Pricing**: 入力 $0.2475/1M · 出力 $4.40/1M · キャッシュ読 $0.25/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-09-14
 - **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, min_p, stop, max_tokens, logit_bias, frequency_penalty, presence_penalty, repetition_penalty, tools, tool_choice, response_format, seed, structured_outputs, logprobs, top_logprobs, reasoning_effort
@@ -10024,12 +10008,12 @@ This model always redirects to the latest model in the DeepSeek Pro family.
 
 - **ID**: `~deepseek/deepseek-v4-flash-latest`
 - **Provider**: ~deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 384,000 tok
 - **Modality**: text->text  (in: text → out: text)
 - **Pricing**: 入力 $0.0456/1M · 出力 $0.27/1M · キャッシュ読 $0.035/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-08-01
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, min_p, frequency_penalty, presence_penalty, repetition_penalty, stop, seed, max_tokens, logit_bias, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls, reasoning_effort, top_a
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, top_k, seed, structured_outputs, response_format, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls, reasoning_effort, repetition_penalty, min_p, logit_bias, top_a
 
 This model always redirects to the latest model in the DeepSeek V4 Flash family.
 
@@ -10220,7 +10204,7 @@ This model always redirects to the latest model in the GPT Sol family.
 
 This model always redirects to the latest model in the GPT Terra family.
 
-### ▎~perplexity（2）
+### ▎~perplexity（4）
 
 #### Perplexity: Decider Flash Latest
 
@@ -10229,6 +10213,17 @@ This model always redirects to the latest model in the GPT Terra family.
 - **Context**: 262K (262,144) tok
 - **Modality**: text+image->decisions  (in: text,image → out: decisions)
 - **Pricing**: 入力 $0.01/1M · 出力 無料/1M
+- **登録日**: 2026-10-16
+
+This model always redirects to the latest model in the Decider Flash family.
+
+#### Perplexity: Decider Flash Latest (free)
+
+- **ID**: `~perplexity/pplx-decider-flash-latest:free`
+- **Provider**: ~perplexity
+- **Context**: 262K (262,144) tok
+- **Modality**: text+image->decisions  (in: text,image → out: decisions)
+- **Pricing**: 入力 無料/1M · 出力 無料/1M  🆓
 - **登録日**: 2026-10-16
 
 This model always redirects to the latest model in the Decider Flash family.
@@ -10243,6 +10238,33 @@ This model always redirects to the latest model in the Decider Flash family.
 - **登録日**: 2026-10-14
 
 This model always redirects to the latest model in the Decider family.
+
+#### Perplexity: Decider Latest (free)
+
+- **ID**: `~perplexity/pplx-decider-latest:free`
+- **Provider**: ~perplexity
+- **Context**: 262K (262,144) tok
+- **Modality**: text+image->decisions  (in: text,image → out: decisions)
+- **Pricing**: 入力 無料/1M · 出力 無料/1M  🆓
+- **登録日**: 2026-10-14
+
+This model always redirects to the latest model in the Decider family.
+
+### ▎~recursive（1）
+
+#### Recursive: Flint Latest (free)
+
+- **ID**: `~recursive/flint-latest:free`
+- **Provider**: ~recursive
+- **Context**: 262K (262,144) tok
+- **Modality**: text->text  (in: text → out: text)
+- **Pricing**: 入力 無料/1M · 出力 無料/1M  🆓
+- **Capabilities**: Function calling, JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
+- **Knowledge cutoff**: 2026-06-01T00:00:00.000Z
+- **登録日**: 2026-12-02
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, seed, tools, response_format, logprobs, top_logprobs
+
+This model always redirects to the latest model in the Flint family.
 
 ### ▎~typesafe（1）
 
@@ -10272,7 +10294,7 @@ This model always redirects to the latest model in the Jev family.
 
 This model always redirects to the latest Grok model from xAI.
 
-### ▎~z-ai（2）
+### ▎~z-ai（3）
 
 #### Z.ai: GLM Flash Latest
 
@@ -10287,15 +10309,28 @@ This model always redirects to the latest Grok model from xAI.
 
 This model always redirects to the latest model in the GLM Flash family.
 
+#### Z.ai: GLM Flash Latest (TEE)
+
+- **ID**: `~z-ai/glm-flash-latest:tee`
+- **Provider**: ~z-ai
+- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Modality**: text+image+video->text  (in: text,image,video → out: text)
+- **Pricing**: 入力 $0.08/1M · 出力 $0.5/1M · キャッシュ読 $0.012/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
+- **登録日**: 2026-08-27
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, min_p, frequency_penalty, presence_penalty, repetition_penalty, max_tokens, stop, seed, logit_bias, response_format, tools, tool_choice, logprobs, top_logprobs, structured_outputs
+
+This model always redirects to the latest model in the GLM Flash family.
+
 #### Z.ai: GLM Latest
 
 - **ID**: `~z-ai/glm-latest`
 - **Provider**: ~z-ai
 - **Context**: 1.04858M (1,048,576) tok / max出力 131,072 tok
 - **Modality**: text+image+video->text  (in: text,image,video → out: text)
-- **Pricing**: 入力 $0.4/1M · 出力 $2.46/1M · キャッシュ読 $0.0744/1M
+- **Pricing**: 入力 $1.20/1M · 出力 $4.00/1M · キャッシュ読 $0.1/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-08-19
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, reasoning_effort, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, stop, frequency_penalty, presence_penalty, seed, top_k, min_p, repetition_penalty, logit_bias
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, reasoning_effort, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, frequency_penalty, presence_penalty, repetition_penalty, seed, stop, top_k, min_p, logit_bias
 
 This model always redirects to the latest GLM model from Z.ai.
