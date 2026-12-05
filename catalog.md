@@ -1,7 +1,7 @@
-# OpenRouter モデルカタログ（全733モデル）
+# OpenRouter モデルカタログ（全736モデル）
 
-- 取得日時: 2026-12-04T06:28:30
-- プロバイダ数: 97 / 無料枠あり: 29
+- 取得日時: 2026-12-05T06:26:36
+- プロバイダ数: 96 / 無料枠あり: 30
 
 ## プロバイダ別サマリ
 
@@ -9,12 +9,12 @@
 |---|--:|--:|--:|--:|
 | openai | 119 | 0.01 | 100.00 | 1,050,000 |
 | google | 63 | 0.00 | 266.67 | 1,048,576 |
-| qwen | 57 | 0.00 | 30.00 | 1,024,000 |
+| qwen | 58 | 0.00 | 30.00 | 1,048,576 |
+| anthropic | 34 | 0.05 | 15.00 | 1,000,000 |
 | mistralai | 33 | 0.02 | 66.67 | 1,048,576 |
-| anthropic | 31 | 0.05 | 15.00 | 1,000,000 |
 | z-ai | 21 | 0.01 | 1.68 | 1,048,576 |
 | recraft | 18 | 0.00 | 0.00 | 65,536 |
-| deepseek | 18 | 0.02 | 0.89 | 1,048,576 |
+| deepseek | 18 | 0.02 | 0.50 | 1,048,576 |
 | nvidia | 16 | 0.00 | 16.67 | 1,048,576 |
 | cohere | 15 | 0.00 | 2.50 | 256,000 |
 | microsoft | 15 | 0.04 | 360,000.00 | 32,768 |
@@ -45,7 +45,7 @@
 | ~openai | 5 | 0.10 | 8.00 | 1,050,000 |
 | sentence-transformers | 5 | 0.01 | 0.01 | 512 |
 | scaledown | 4 | 0.00 | 0.04 | 1,000,000 |
-| xiaomi | 4 | 0.06 | 4.35 | 1,048,576 |
+| xiaomi | 4 | 0.10 | 4.35 | 1,048,576 |
 | nace-ai | 4 | 0.04 | 0.06 | 262,144 |
 | cloudflare | 4 | 0.02 | 0.19 | 65,537 |
 | ~perplexity | 4 | 0.00 | 0.02 | 262,144 |
@@ -74,6 +74,7 @@
 | rekaai | 2 | 0.10 | 0.10 | 65,536 |
 | relace | 2 | 0.85 | 1.00 | 256,000 |
 | thenlper | 2 | 0.01 | 0.01 | 512 |
+| stealth | 1 | 0.00 | 0.00 | 1,048,576 |
 | ~recursive | 1 | 0.00 | 0.00 | 262,144 |
 | recursive | 1 | 0.00 | 0.00 | 262,144 |
 | antdigital | 1 | 0.00 | 0.00 | 32,768 |
@@ -99,11 +100,9 @@
 | writer | 1 | 0.60 | 0.60 | 1,040,000 |
 | nousresearch | 1 | 1.00 | 1.00 | 131,072 |
 | cognitivecomputations | 1 | 0.20 | 0.20 | 128,000 |
-| anthracite-org | 1 | 2.50 | 2.50 | 32,768 |
+| tngtech | 1 | 1.00 | 1.00 | 131,072 |
 | sao10k | 1 | 0.04 | 0.04 | 8,192 |
-| mancer | 1 | 0.30 | 0.30 | 8,000 |
-| undi95 | 1 | 0.30 | 0.30 | 6,144 |
-| gryphe | 1 | 0.08 | 0.08 | 8,192 |
+| gryphe | 1 | 0.08 | 0.08 | 4,096 |
 
 ## モデル詳細
 
@@ -250,11 +249,11 @@ Wan 3.0 Prime is a fast-mode variant of [Wan 3.0](https://openrouter.ai/alibaba/
 - **Provider**: amazon
 - **Context**: 1.04858M (1,048,576) tok / max出力 131,072 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.85/1M · 出力 $2.65/1M · キャッシュ読 $0.085/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
+- **Pricing**: 入力 $0.8/1M · 出力 $2.50/1M · キャッシュ読 $0.03/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs
 - **登録日**: 2026-12-01
 - **HF**: `Amazon-FMR/Ergo`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, seed, top_k, repetition_penalty, response_format, structured_outputs, tools, tool_choice
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, stop, max_tokens, logit_bias, frequency_penalty, presence_penalty, repetition_penalty, response_format, structured_outputs, tools, logprobs, top_logprobs, tool_choice
 
 Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights are open, so you can download, self-host and fine-tune it.
 
@@ -264,7 +263,7 @@ Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent
 - **Provider**: amazon
 - **Context**: 1M (1,000,000) tok / max出力 65,535 tok
 - **Modality**: text+image+file+video->text  (in: text,image,file,video → out: text)
-- **Pricing**: 入力 $0.3/1M · 出力 $2.50/1M
+- **Pricing**: 入力 $0.33/1M · 出力 $2.75/1M
 - **Capabilities**: Function calling, Tool choice, Reasoning(思考), Reasoning出力
 - **登録日**: 2025-12-02
 - **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, top_k, stop, tool_choice, tools
@@ -396,26 +395,7 @@ LingDT Decision Fast 1.0 is a Ling-based decision model from Ant Digital. It is 
 
 It answers choice, score, and yes/no questions, and can also extract text spans with confidence values for up to 96 named fields in a single request. Context limits are 32,768 tokens per question and 65,536 tokens total across multiple questions in a single request.
 
-### ▎anthracite-org（1）
-
-#### Magnum v4 72B
-
-- **ID**: `anthracite-org/magnum-v4-72b`
-- **Provider**: anthracite-org
-- **Context**: 32K (32,768) tok / max出力 4,096 tok
-- **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $2.50/1M · 出力 $5.00/1M · キャッシュ読 $2.50/1M
-- **Capabilities**: Structured outputs(JSONスキーマ), JSON mode, logprobs, Seed固定
-- **Knowledge cutoff**: 2024-06-30T23:59:59.000Z
-- **登録日**: 2024-10-22
-- **HF**: `anthracite-org/magnum-v4-72b`
-- **対応パラメータ**: response_format, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, repetition_penalty, logit_bias, top_k, min_p, seed, top_a, logprobs, top_logprobs, structured_outputs
-
-This is a series of models designed to replicate the prose quality of the Claude 3 models, specifically Sonnet(https://openrouter.ai/anthropic/claude-3.5-sonnet) and Opus(https://openrouter.ai/anthropic/claude-3-opus).
-
-The model is fine-tuned on top of [Qwen2.5 72B](https://openrouter.ai/qwen/qwen-2.5-72b-instruct).
-
-### ▎anthropic（31）
+### ▎anthropic（34）
 
 #### Anthropic: Claude Fable 5
 
@@ -558,6 +538,53 @@ It is the first Haiku model with adjustable effort. Thinking is adaptive and on 
 Claude Haiku 5.5 is Anthropic's small, fast model for high-volume, cost-sensitive work such as summarization, subagents, and browser use. It succeeds Claude Haiku 4.5 with stronger coding, computer use, and knowledge work, and accepts text and image input with a 1M-token context window.
 
 It is the first Haiku model with adjustable effort. Thinking is adaptive and on by default, with effort as the main lever for trading off depth, latency, and cost; it can be turned off at low, medium, and high effort.
+
+#### Anthropic: Claude Mythos 5
+
+- **ID**: `anthropic/claude-mythos-5`
+- **Provider**: anthropic
+- **Context**: 1M (1,000,000) tok / max出力 128,000 tok
+- **Modality**: text+image+file->text  (in: text,image,file → out: text)
+- **Pricing**: 入力 $10.00/1M · 出力 $50.00/1M · キャッシュ読 $1.00/1M · キャッシュ書 $12.50/1M · Web検索 $0.01 · Web Search $0.01/1K calls
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
+- **Knowledge cutoff**: 2026-01-01T00:00:00.000Z
+- **登録日**: 2026-10-29
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, stop, tool_choice, tools, structured_outputs, response_format, verbosity
+
+Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity and other sensitive work. It has the same specifications as Claude Fable 5: text, image, and file inputs with text output, adaptive thinking with effort control, and a 1M-token context window. Claude Mythos 5.1 is the current Mythos model.
+
+Access requires an Anthropic-verified organization; on OpenRouter it is available only through your own provider key.
+
+#### Anthropic: Claude Mythos 5.1
+
+- **ID**: `anthropic/claude-mythos-5.1`
+- **Provider**: anthropic
+- **Context**: 1M (1,000,000) tok / max出力 128,000 tok
+- **Modality**: text+image+file->text  (in: text,image,file → out: text)
+- **Pricing**: 入力 $10.00/1M · 出力 $50.00/1M · キャッシュ読 $0.25/1M · キャッシュ書 $12.50/1M · Web検索 $0.01 · Web Search $0.01/1K calls
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
+- **Knowledge cutoff**: 2026-06-01T00:00:00.000Z
+- **登録日**: 2026-10-29
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, stop, tool_choice, tools, structured_outputs, response_format, verbosity
+
+Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity and other sensitive work. It has the same specifications as Claude Fable 5.1: text, image, and file inputs with text output, adaptive thinking with effort control, and a 1M-token context window.
+
+Access requires an Anthropic-verified organization; on OpenRouter it is available only through your own provider key.
+
+#### Anthropic: Claude Mythos 5.2
+
+- **ID**: `anthropic/claude-mythos-5.2`
+- **Provider**: anthropic
+- **Context**: 1M (1,000,000) tok / max出力 128,000 tok
+- **Modality**: text+image+file->text  (in: text,image,file → out: text)
+- **Pricing**: 入力 $8.00/1M · 出力 $40.00/1M · キャッシュ読 $0.2/1M · キャッシュ書 $10.00/1M · Web検索 $0.01 · Web Search $0.01/1K calls
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
+- **登録日**: 2026-11-09
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, stop, tool_choice, tools, structured_outputs, response_format, verbosity
+
+Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity and other sensitive work. It has the same specifications as Claude Fable 5.2: text, image, and file inputs with text output, always-on adaptive thinking with effort control (low to max, default high), preserved thinking across turns, and a 1M-token context window.
+
+Access requires an Anthropic-verified organization; on OpenRouter it is available only through your own provider key.
 
 #### Anthropic: Claude Opus 4.1
 
@@ -1307,8 +1334,8 @@ Seed Audio 1.0 is ByteDance Seed's non-streaming audio generation model. It prod
 - **ID**: `bytedance-seed/seed-audio-1-5`
 - **Provider**: bytedance-seed
 - **Context**: — tok
-- **Modality**: text->speech  (in: text → out: speech)
-- **Pricing**: 入力 無料/1M · 出力 $2,500.00/1M · Audio Output $0.0025/minute · Audio Output (video reference) $0.015/minute
+- **Modality**: text+image+audio+video->speech  (in: text,image,audio,video → out: speech)
+- **Pricing**: 入力 無料/1M · 出力 $2,500.00/1M · Audio Output $0.0025/minute · Audio Output (video reference) $0.015/minute · Audio Output (track separation) $0.000833333/minute
 - **登録日**: 2026-12-02
 
 Seed Audio 1.5 is ByteDance Seed's audio generation model. From a natural-language text prompt it produces speech, sound effects, and background music in a single request, with timestamp-level control over each. Voice and style can be guided by a preset Seed voice, up to three reference audio clips for voice cloning, or a reference image. It supports 33 languages and up to six minutes of audio per request, with MP3 or PCM output. Suited to audiobooks, voiceovers, games, and similar workloads.
@@ -1830,13 +1857,13 @@ The model was trained under conditions aligned with V3.1-Terminus to enable dire
 
 - **ID**: `deepseek/deepseek-v4-flash`
 - **Provider**: deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 384,000 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.07/1M · 出力 $0.5/1M · キャッシュ読 $0.04/1M
-- **Capabilities**: Function calling, Tool choice, JSON mode, Reasoning(思考), Reasoning出力
+- **Pricing**: 入力 $0.0557/1M · 出力 $0.1114/1M · キャッシュ読 $0.0111/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs
 - **登録日**: 2026-04-24
 - **HF**: `deepseek-ai/DeepSeek-V4-Flash`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, min_p, stop, max_tokens, logit_bias, frequency_penalty, presence_penalty, repetition_penalty, response_format, tools, tool_choice
+- **対応パラメータ**: reasoning, include_reasoning, response_format, tools, tool_choice, logprobs, top_logprobs, structured_outputs, max_tokens, temperature, top_p, stop
 
 DeepSeek V4 Flash is an efficiency-optimized Mixture-of-Experts model from DeepSeek with 284B total parameters and 13B activated parameters, supporting a 1M-token context window. It is designed for fast inference and high-throughput workloads, while maintaining strong reasoning and coding performance.
 
@@ -1846,13 +1873,13 @@ The model includes hybrid attention for efficient long-context processing. Reaso
 
 - **ID**: `deepseek/deepseek-v4-flash-0731`
 - **Provider**: deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 384,000 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.0456/1M · 出力 $0.27/1M · キャッシュ読 $0.035/1M
+- **Pricing**: 入力 $0.0458/1M · 出力 $0.27/1M · キャッシュ読 $0.035/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-07-31
 - **HF**: `deepseek-ai/DeepSeek-V4-Flash-0731`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, top_k, seed, structured_outputs, response_format, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls, reasoning_effort, repetition_penalty
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, min_p, frequency_penalty, presence_penalty, repetition_penalty, stop, seed, max_tokens, logit_bias, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
 
 DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows. This is the GA release of DeepSeek V4 Flash.
 
@@ -1892,7 +1919,7 @@ It is suited for document and chart understanding, visual question answering, an
 - **Provider**: deepseek
 - **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.89/1M · 出力 $1.51/1M · キャッシュ読 $0.2/1M
+- **Pricing**: 入力 $0.4328/1M · 出力 $1.54/1M · キャッシュ読 $0.23/1M
 - **Capabilities**: Function calling, Tool choice, JSON mode, Reasoning(思考), Reasoning出力
 - **登録日**: 2026-04-24
 - **HF**: `deepseek-ai/DeepSeek-V4-Pro`
@@ -1908,7 +1935,7 @@ Built on the same architecture as DeepSeek V4 Flash, it introduces a hybrid atte
 - **Provider**: deepseek
 - **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.2948/1M · 出力 $4.40/1M · キャッシュ読 $0.29/1M
+- **Pricing**: 入力 $0.1307/1M · 出力 $4.40/1M · キャッシュ読 $0.13/1M
 - **Capabilities**: Function calling, Tool choice, JSON mode, Reasoning(思考), Reasoning出力
 - **登録日**: 2026-08-12
 - **HF**: `deepseek-ai/DeepSeek-V4-Pro-0813`
@@ -1920,13 +1947,13 @@ DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. Th
 
 - **ID**: `deepseek/deepseek-v4.1-flash`
 - **Provider**: deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.05/1M · 出力 $0.3/1M · キャッシュ読 $0.003/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
+- **Pricing**: 入力 $0.0501/1M · 出力 $0.2004/1M · キャッシュ読 $0.001/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
 - **登録日**: 2026-09-10
 - **HF**: `deepseek-ai/DeepSeek-V4.1-Flash`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, frequency_penalty, presence_penalty, stop, seed, max_tokens, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, stop, response_format, structured_outputs, tools, tool_choice
 
 DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative to the model's total size. Image understanding is native to the architecture, with visual and text embeddings trained jointly from the start of pre-training rather than added afterward as in the earlier experimental [V4 Flash Vision Exp](https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp).
 
@@ -3009,10 +3036,10 @@ Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from G
 - **Context**: 262K (262,144) tok / max出力 65,024 tok
 - **Modality**: text+image+video->text  (in: text,image,video → out: text)
 - **Pricing**: 入力 $0.1/1M · 出力 $0.34/1M · キャッシュ読 $0.1/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
+- **Capabilities**: Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-04-02
 - **HF**: `google/gemma-4-31B-it`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, max_tokens, stop, seed, top_p, tools, tool_choice, response_format, structured_outputs
+- **対応パラメータ**: reasoning, include_reasoning, temperature, max_tokens, stop, seed, top_p
 
 Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function calling, and multilingual support across 140+ languages. Strong on coding, reasoning, and document understanding tasks. Apache 2.0 license.
 
@@ -3101,7 +3128,7 @@ Google's most cost-effective video generation model, designed for high-volume ap
 
 - **ID**: `gryphe/mythomax-l2-13b`
 - **Provider**: gryphe
-- **Context**: 8K (8,192) tok / max出力 4,096 tok
+- **Context**: 4K (4,096) tok / max出力 4,096 tok
 - **Modality**: text->text  (in: text → out: text)
 - **Pricing**: 入力 $0.08/1M · 出力 $0.11/1M
 - **Capabilities**: Structured outputs(JSONスキーマ), logprobs, Seed固定
@@ -3570,22 +3597,6 @@ A compact 1.7B-parameter text model with a 256K-token context, post-trained for 
 - **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, seed, top_k, min_p, repetition_penalty, tools, tool_choice, response_format, structured_outputs, logprobs, top_logprobs, max_completion_tokens
 
 A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used to train Liquid models.
-
-### ▎mancer（1）
-
-#### Mancer: Weaver (alpha)
-
-- **ID**: `mancer/weaver`
-- **Provider**: mancer
-- **Context**: 8K (8,000) tok / max出力 6,000 tok
-- **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.3/1M · 出力 $0.5/1M · キャッシュ読 $0.3/1M
-- **Capabilities**: JSON mode, logprobs, Seed固定
-- **Knowledge cutoff**: 2023-06-30T23:59:59.000Z
-- **登録日**: 2023-08-02
-- **対応パラメータ**: response_format, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, repetition_penalty, logit_bias, top_k, min_p, seed, top_a, logprobs, top_logprobs
-
-An attempt to recreate Claude-style verbosity, but don't expect the same level of coherence or memory. Meant for use in roleplay/narrative situations.
 
 ### ▎meta（12）
 
@@ -7362,7 +7373,7 @@ Bonsai 2 27B is a 27B-parameter reasoning model from PrismML derived from Qwen3.
 
 Ternary Bonsai 2 9B is PrismML’s compact, open-weight language model for conversational AI, reasoning, and tool use. Built on Qwen3.5, it uses ternary weights packed into 2 bits for efficient inference. It accepts text and image input. Its 262K-token context window supports long conversations and document-heavy workflows, with up to 64K output tokens per response.
 
-### ▎qwen（57）
+### ▎qwen（58）
 
 #### Qwen2.5 72B Instruct
 
@@ -8151,6 +8162,22 @@ Qwen3.8 Max Prime is a higher-throughput variant of Qwen3.8 Max from Alibaba's Q
 - **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, seed, presence_penalty, response_format, tools, structured_outputs, top_k, frequency_penalty, stop, logprobs, top_logprobs, tool_choice
 
 Qwen3.8 Omni Flash is an omni-modal reasoning model from Alibaba, the first Qwen model built around agentic capabilities with native audio-video understanding. It is suited for audio-video analysis and summarization, video editing and production workflows, audio-video dialogue, coding, knowledge work, and GUI interaction, and it is particularly strong at long-form multimedia tasks that combine speech, sound, and visual context. It also supports two-channel and four-channel spatial audio understanding.
+
+#### Qwen: Qwen4 35B A3B
+
+- **ID**: `qwen/qwen4-35b-a3b`
+- **Provider**: qwen
+- **Context**: 1.04858M (1,048,576) tok / max出力 65,536 tok
+- **Modality**: text+image+video->text  (in: text,image,video → out: text)
+- **Pricing**: 入力 $0.04/1M · 出力 $0.3/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
+- **登録日**: 2026-12-04
+- **HF**: `Qwen/Qwen4-35B-A3B`
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, top_k, response_format, structured_outputs, tools, tool_choice
+
+Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and it reads images and video as well as text. As a sparse mixture-of-experts model with 3B active / 35B total parameters, it is positioned as the efficient, self-hostable member of the Qwen4 family.
+
+Reasoning is on by default and can be set to low, high, or xhigh, or turned off.
 
 #### Qwen: Qwen4 Max
 
@@ -8956,6 +8983,23 @@ Riverflow 2.6 adds custom output dimensions: pass `size` as `WIDTHxHEIGHT` (up t
 
 Speechify's recommended streaming text-to-speech model, covering 48 languages including English under one model, with the language chosen per request.
 
+### ▎stealth（1）
+
+#### Tinsel Alpha
+
+- **ID**: `stealth/tinsel-alpha`
+- **Provider**: stealth
+- **Context**: 1.04858M (1,048,576) tok
+- **Modality**: text+image+file+audio+video->text  (in: text,image,file,audio,video → out: text)
+- **Pricing**: 入力 無料/1M · 出力 無料/1M  🆓
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
+- **登録日**: 2026-12-04
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, structured_outputs, tool_choice, tools, response_format
+
+Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow, let a larger reasoning model make the plan and use Tinsel Alpha to carry out the individual steps.
+
+Tinsel Alpha is a stealth model offered free to use to gather feedback. OpenRouter routes requests to it and is not its developer, owner, or provider. Prompts and completions may be retained by the provider but are not used for training; all other use is governed by the [Stealth Model Terms](https://openrouter.ai/terms/stealth).
+
 ### ▎stepfun（2）
 
 #### StepFun: Step 3.7 Flash
@@ -9272,6 +9316,23 @@ Inkling Small is an open-weight multimodal mixture-of-experts model from Thinkin
 
 Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of the Inkling family and is suited for reasoning, coding, agentic workflows, retrieval-augmented generation, instruction following, and multilingual conversation.
 
+### ▎tngtech（1）
+
+#### TNG: DeepSeek R1T2 Chimera
+
+- **ID**: `tngtech/deepseek-r1t2-chimera`
+- **Provider**: tngtech
+- **Context**: 131K (131,072) tok / max出力 32,768 tok
+- **Modality**: text->text  (in: text → out: text)
+- **Pricing**: 入力 $1.00/1M · 出力 $2.62/1M · キャッシュ読 $0.02/1M
+- **Capabilities**: Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
+- **Knowledge cutoff**: 2024-07-31T23:59:59.000Z
+- **登録日**: 2025-07-08
+- **HF**: `tngtech/DeepSeek-TNG-R1T2-Chimera`
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, repetition_penalty, top_k, min_p, seed, response_format, structured_outputs
+
+DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI’s R1-0528, R1, and V3-0324 checkpoints with an Assembly-of-Experts merge. The tri-parent design yields strong reasoning performance while running roughly 20 % faster than the original R1 and more than 2× faster than R1-0528 under vLLM, giving a favorable cost-to-intelligence trade-off. The checkpoint supports contexts up to 60 k tokens in standard use (tested to ~130 k) and maintains consistent <think> token behaviour, making it suitable for long-context analysis, dialogue and other open-ended generation tasks.
+
 ### ▎togethercomputer（1）
 
 #### Together: Tev1 4B Experimental
@@ -9315,23 +9376,6 @@ Learn more in TypeSafe's docs: https://docs.typesafe.ai/concepts/system-one
 Jev 1.14 is the latest version of Jev, TypeSafe's structured decision model and the first of its System One models. System One models make fast, structured decisions for software, returning a typed answer rather than free-form text. It is suited for routing, classification, and other decision points inside an application where a fast, predictable answer matters more than generated prose.
 
 Learn more in TypeSafe's docs: https://docs.typesafe.ai/models
-
-### ▎undi95（1）
-
-#### ReMM SLERP 13B
-
-- **ID**: `undi95/remm-slerp-l2-13b`
-- **Provider**: undi95
-- **Context**: 6K (6,144) tok / max出力 6,144 tok
-- **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.3/1M · 出力 $0.5/1M · キャッシュ読 $0.2/1M
-- **Capabilities**: Structured outputs(JSONスキーマ), JSON mode, logprobs, Seed固定
-- **Knowledge cutoff**: 2023-06-30T23:59:59.000Z
-- **登録日**: 2023-07-22
-- **HF**: `Undi95/ReMM-SLERP-L2-13B`
-- **対応パラメータ**: response_format, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, repetition_penalty, logit_bias, top_k, min_p, seed, top_a, logprobs, top_logprobs, structured_outputs
-
-A recreation trial of the original MythoMax-L2-B13 but with updated models. #merge
 
 ### ▎upstage（5）
 
@@ -9639,13 +9683,13 @@ Grok Voice TTS 1.0 is a text-to-speech model from SpaceXSI. It converts text int
 
 - **ID**: `xiaomi/mimo-v2.6-flash`
 - **Provider**: xiaomi
-- **Context**: 1.04858M (1,048,576) tok / max出力 32,768 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 65,536 tok
 - **Modality**: text+image+audio+video->text  (in: text,image,audio,video → out: text)
-- **Pricing**: 入力 $0.0625/1M · 出力 $0.2/1M · キャッシュ読 $0.0125/1M
-- **Capabilities**: Function calling, Tool choice, Reasoning(思考), Reasoning出力, Seed固定
+- **Pricing**: 入力 $0.1/1M · 出力 $0.28/1M · キャッシュ読 $0.0028/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-09-21
 - **HF**: `XiaomiMiMo/MiMo-V2.6-Flash-RL`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, repetition_penalty, top_k, min_p, seed, tools, tool_choice
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, frequency_penalty, presence_penalty, repetition_penalty, stop, seed, max_tokens, response_format, structured_outputs, tools, tool_choice, strict_tool_schemas
 
 MiMo-V2.6-Flash is an open-source foundation model developed by Xiaomi. Built on a Mixture-of-Experts architecture with 309B total parameters and 15B activated per token, it employs a hybrid attention mechanism for greater computational efficiency. The model features a 1M-token context window and native multimodal capabilities. Optimized for agentic workflows, it delivers strong performance across coding, visual, general, and research scenarios, excelling at complex, long-horizon tasks with robust generalization across a diverse range of agent harnesses.
 
@@ -9830,13 +9874,13 @@ GLM-5 Turbo is a new model from Z.ai designed for fast inference and strong perf
 
 - **ID**: `z-ai/glm-5.1`
 - **Provider**: z-ai
-- **Context**: 204K (204,800) tok / max出力 65,535 tok
+- **Context**: 204K (204,800) tok / max出力 131,072 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.9/1M · 出力 $2.90/1M · キャッシュ読 $0.09/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
+- **Pricing**: 入力 $0.8988/1M · 出力 $2.82/1M · キャッシュ読 $0.1669/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
 - **登録日**: 2026-04-07
 - **HF**: `zai-org/GLM-5.1`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, seed, top_k, repetition_penalty, structured_outputs, tools, tool_choice, response_format
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, frequency_penalty, presence_penalty, repetition_penalty, stop, response_format, structured_outputs, tools, tool_choice
 
 GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on a single task for more than 8 hours, autonomously planning, executing, and improving itself throughout the process, ultimately delivering complete, engineering-grade results.
 
@@ -10088,10 +10132,10 @@ This model always redirects to the latest model in the DeepSeek Flash family.
 - **Provider**: ~deepseek
 - **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.2948/1M · 出力 $4.40/1M · キャッシュ読 $0.29/1M
+- **Pricing**: 入力 $0.1307/1M · 出力 $4.40/1M · キャッシュ読 $0.13/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-09-14
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, min_p, stop, max_tokens, logit_bias, frequency_penalty, presence_penalty, repetition_penalty, tools, tool_choice, response_format, seed, structured_outputs, logprobs, top_logprobs, reasoning_effort
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, min_p, stop, max_tokens, logit_bias, frequency_penalty, presence_penalty, repetition_penalty, tools, tool_choice, response_format, structured_outputs, logprobs, top_logprobs, seed, reasoning_effort
 
 This model always redirects to the latest model in the DeepSeek Pro family.
 
@@ -10099,12 +10143,12 @@ This model always redirects to the latest model in the DeepSeek Pro family.
 
 - **ID**: `~deepseek/deepseek-v4-flash-latest`
 - **Provider**: ~deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 384,000 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.0456/1M · 出力 $0.27/1M · キャッシュ読 $0.035/1M
+- **Pricing**: 入力 $0.0458/1M · 出力 $0.27/1M · キャッシュ読 $0.035/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-08-01
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, top_k, seed, structured_outputs, response_format, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls, reasoning_effort, repetition_penalty, min_p, logit_bias, top_a
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, min_p, frequency_penalty, presence_penalty, repetition_penalty, stop, seed, max_tokens, logit_bias, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls, reasoning_effort
 
 This model always redirects to the latest model in the DeepSeek V4 Flash family.
 
