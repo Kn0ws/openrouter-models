@@ -1,3 +1,4 @@
+import io
 import json
 import os
 import tempfile
@@ -28,6 +29,53 @@ def recording_opener(payload, requests):
         return FakeResponse(payload)
 
     return opener
+
+
+class CatalogPricingTests(unittest.TestCase):
+    def test_unit_only_rate_is_not_a_per_token_price(self):
+        for rate, multiplier, unit, expected in [
+            ("0.008", 1, "/minute", 0.008),
+            ("0.000015", 1_000_000, "/M UTF-8 bytes", 15),
+            ("0.0025", 60, "/minute", 0.15),
+        ]:
+            with self.subTest(rate=rate):
+                sku = {"kind": "unit", "sku_label": "Audio", "price": rate,
+                       "unitLabel": unit, "displayMultiplier": multiplier, "tiers": [{"price": rate}]}
+                pricing = {"prompt": rate, "completion": "0", "display_pricing": [sku]}
+                model = orm.normalize_frontend({"slug": "example/audio", "endpoint": {"pricing": pricing}})
+                row = orm.export_site_data([model])["models"][0]
+                self.assertFalse(row["free"])
+                self.assertIsNone(row["price_in"])
+                self.assertIsNone(row["price_out"])
+                self.assertEqual(row["price_units"][0]["price"], expected)
+                self.assertEqual(row["price_units"][0]["tiers"][0]["price"], expected)
+                self.assertNotIn("/1M", orm.model_detail_md(model))
+
+    def test_mixed_pricing_preserves_token_price_and_old_unit_snapshots(self):
+        pricing = {"prompt": "0.000001", "completion": "0", "display_pricing": [
+            {"kind": "token", "price": "0.000001"},
+            {"kind": "unit", "price": "0.000001", "displayMultiplier": 1000, "unitLabel": "/1K calls"},
+        ]}
+        model = orm.normalize_frontend({"slug": "example/mixed", "endpoint": {"pricing": pricing}})
+        old = {"id": "example/old", "pricing": {"prompt": "0", "completion": "0",
+               "units": [{"label": "Image", "unit": "/image", "price": 0.02}]}}
+        rows = orm.index_by_id(orm.export_site_data([model, old])["models"])
+        self.assertEqual(rows["example/mixed"]["price_in"], 1)
+        self.assertEqual(rows["example/mixed"]["price_units"][0]["price"], 0.001)
+        self.assertFalse(rows["example/old"]["free"])
+        self.assertEqual(rows["example/old"]["price_units"][0]["price"], 0.02)
+
+    def test_voice_session_keeps_separately_billed_tokens(self):
+        pricing = orm._norm_pricing({"prompt": "0.08", "completion": "0", "display_pricing": [
+            {"kind": "unit", "price": "0.08", "sku_label": "Session Minutes", "unitLabel": "/minute"},
+            {"kind": "token", "price": "0.0000018", "sku_label": "LLM Input",
+             "displayMultiplier": 1_000_000, "unitLabel": "/M tokens"},
+        ]})
+        self.assertNotIn("prompt", pricing)
+        self.assertEqual(pricing["units"], [
+            {"label": "Session Minutes", "price": 0.08, "unit": "/minute"},
+            {"label": "LLM Input", "price": 1.8, "unit": "/M tokens"},
+        ])
 
 
 class TranslationSafetyTests(unittest.TestCase):
@@ -83,6 +131,56 @@ class TranslationSafetyTests(unittest.TestCase):
         }
         with self.assertRaisesRegex(RuntimeError, "フィールドが不正"):
             orm.parse_translation_response(response)
+
+    def test_invalid_field_rejects_entire_record_without_logging_text(self):
+        for value in ("  " + "あ" * 19 + "  ", "あ" * 1801, "あ" * 20 + "\x00"):
+            content = json.dumps({"desc_ja": "い" * 20, "good_at": value})
+            with self.assertRaisesRegex(orm.TranslationFieldError, "good_at") as error:
+                orm.parse_translation_response({"choices": [{"message": {"content": content}}]})
+            self.assertNotIn("あ", str(error.exception))
+
+    def test_invalid_translation_is_deferred_and_retried_only_on_next_run(self):
+        models = [{"id": name} for name in ("a", "b:free", "c")]
+        args = types.SimpleNamespace(verify_key=False, dry_run=False)
+        valid = {"desc_ja": "公開されている情報に基づいた日本語の説明です。",
+                 "good_at": "長い録音ファイルの文字起こしに適しています。"}
+        responses = [
+            {"choices": [{"message": {"content": json.dumps({**valid, "good_at": usage})}}]}
+            for usage in (valid["good_at"], "短い訳", valid["good_at"], valid["good_at"])
+        ]
+        with tempfile.TemporaryDirectory() as temp_dir, \
+             mock.patch.object(orm, "BASE_DIR", temp_dir), \
+             mock.patch.object(orm, "list_snapshots", return_value=["snapshot"]), \
+             mock.patch.object(orm, "load_snapshot", return_value=models), \
+             mock.patch.dict(os.environ, {orm.TRANSLATION_TOKEN_ENV: "test-token"}), \
+             mock.patch.object(orm, "verify_translation_key"), \
+             mock.patch.object(orm, "_openrouter_json", side_effect=responses) as api, \
+             mock.patch("sys.stderr", new_callable=io.StringIO) as log:
+            orm.cmd_translate(args)
+            self.assertEqual(api.call_count, 3)
+            self.assertEqual(orm.load_translations(), {"a": valid, "c": valid})
+            self.assertIn("b:free", log.getvalue())
+            self.assertIn("good_at が 3 文字", log.getvalue())
+            self.assertNotIn("短い訳", log.getvalue())
+            with self.assertRaises(SystemExit) as pending:
+                orm.cmd_untranslated(types.SimpleNamespace(require_complete=True))
+            self.assertEqual(pending.exception.code, 2)
+            orm.cmd_translate(args)
+            self.assertEqual(api.call_count, 4)
+            self.assertEqual(orm.load_translations(), {"a": valid, "b:free": valid, "c": valid})
+            orm.cmd_untranslated(types.SimpleNamespace(require_complete=True))
+
+    def test_no_valid_translation_stops_without_saving(self):
+        with mock.patch.object(orm, "list_snapshots", return_value=["snapshot"]), \
+             mock.patch.object(orm, "load_snapshot", return_value=[{"id": "example/bad"}]), \
+             mock.patch.object(orm, "load_translations", return_value={}), \
+             mock.patch.dict(os.environ, {orm.TRANSLATION_TOKEN_ENV: "test-token"}), \
+             mock.patch.object(orm, "verify_translation_key"), \
+             mock.patch.object(orm, "translate_model", side_effect=orm.TranslationFieldError("good_at")), \
+             mock.patch.object(orm, "save_translations_atomically") as save:
+            with self.assertRaisesRegex(RuntimeError, "検証に合格"):
+                orm.cmd_translate(types.SimpleNamespace(verify_key=False, dry_run=False))
+            save.assert_not_called()
 
     def test_verify_translation_key_rejects_management_or_unbounded_key(self):
         requests = []

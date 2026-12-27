@@ -31,8 +31,7 @@
 ```bash
 python3 or_models.py fetch         # 最新取得＋前回スナップショットとの差分を表示（変更が無ければ破棄）
 python3 or_models.py translate     # 未翻訳だけを安全な構造化出力で日本語化
-python3 or_models.py export        # index.html 用に models.json / catalog.md を再生成
-python3 or_models.py untranslated  # 日本語訳が無いモデルを抽出（→ untranslated.json）
+python3 or_models.py untranslated --require-complete && python3 or_models.py export  # 未訳がなければ公開データを再生成
 git add -A -- snapshots models.json catalog.md translations.json && git commit -m "update models" && git push
 ```
 
@@ -51,7 +50,11 @@ git add -A -- snapshots models.json catalog.md translations.json && git commit -
 - OpenRouter の Guardrail を使える場合は、同じキーに `openai/gpt-4o-mini` だけを許可し、データ収集を拒否する。
 - Secret は Actions Secret にだけ保存し、リポジトリ・Issue・ログ・環境変数ファイルへ書かない。
 
-ワークフローは新規・保留中を含む未訳を毎回最大20モデル、1モデルあたり1リクエスト（自動再試行なし）で処理します。20件を超える場合は訳文バッチとスナップショットだけを保存し、次回実行で続きから処理します。`models.json` と `catalog.md` は未訳がゼロになった時だけ更新するため、英語だけの新モデルを公開しません。モデル・送信先・スキーマ・出力長はコードで固定し、構造化出力をローカルでも検証します。キーが未設定・管理キー・上限超過・API失敗・不正な応答のいずれでも、そのバッチの `translations.json` を変更せず公開を停止します（fail-closed）。
+ワークフローは新規・保留中の未訳を1回につき最大20モデル、各1リクエストで処理します。同じ実行内では再試行しません。モデル・送信先・スキーマ・出力長はコードで固定し、構造化出力をローカルでも検証します。
+
+- 2項目のどちらかが前後の空白を除いて20〜1800文字の範囲外、またはNUL文字を含む場合、そのモデルの訳全体を保留します。検証を通過した他の訳はまとめて保存し、次回は未訳分だけを処理します。
+- 有効な訳が1件もなかった場合や、キー・API・応答形式に問題がある場合は、今回の訳を保存せずに停止します。
+- 未訳が残る間はスナップショットと検証済みの訳だけを保存します。`models.json` と `catalog.md` は全件の翻訳が揃ってから更新します。特定のIDで保留が続くときは、ログの「翻訳保留」と最新スナップショットの原文を確認し、そのIDの日本語訳を `translations.json` に追加できます。
 
 手動実行・再実行はリポジトリ所有者だけに制限しています。Secret 設定後は Actions の **Run workflow** で `verify_translation_key` を有効にすると、推論や公開をせずキーの種類・利用上限だけを確認できます。
 

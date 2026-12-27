@@ -129,14 +129,16 @@ const esc = s => (s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;
 const jamods = a => (a||[]).map(x=>MOD_JA[x]||x).join("・");
 // 単位課金SKU（画像/動画生成等）の日本語化
 const UNIT_JA = {"/image":"/枚","/second":"/秒","/search":"/検索","/song":"/曲","/megapixel":"/MP",
-  "/font":"/書体","/reference":"/枚","/M tokens":"/1M tok","/request":"/回","/minute":"/分","/hour":"/時間"};
+  "/font":"/書体","/reference":"/枚","/M tokens":"/1M tok","/request":"/回","/minute":"/分","/hour":"/時間",
+  "/M characters":"/100万文字","/M UTF-8 bytes":"/100万バイト","/1K calls":"/1,000回","/generation":"/回"};
 const SKU_JA = {"Image Output":"画像","Output Image":"画像","Image Input":"入力画像","Input Image":"入力画像",
   "Video Output":"動画","Video Generation":"動画","Video (with audio)":"動画(音声あり)","Video (no audio)":"動画(音声なし)",
   "Text to Video":"テキスト→動画","Image to Video":"画像→動画","Search units":"検索","Song Generation":"楽曲",
   "Font Input":"フォント入力","Super Resolution":"超解像","Web Search":"Web検索",
-  "Audio Minutes":"音声","Audio Seconds":"音声","Audio Hours":"音声"};
+  "Audio Minutes":"音声","Audio Seconds":"音声","Audio Hours":"音声","Characters":"文字","UTF-8 Bytes":"UTF-8",
+  "Session Minutes":"セッション","Audio Session Minutes":"音声セッション","Session Hours":"セッション"};
 function priceHTML(m){
-  const units=(m.price_units||[]).filter(u=>u.price>0 && u.unit!=="/M tokens");
+  const units=(m.price_units||[]).filter(u=>u.price>0);
   const unitsHTML=units.map(u=>{
     let v=fmtPrice(u.price);
     if(u.tiers&&u.tiers.length){
@@ -156,11 +158,11 @@ let MODELS=[], TX={}, FILTERS={free:false,tools:false,reasoning:false};
 const $ = id => document.getElementById(id);
 
 Promise.all([
-  fetch("models.json").then(r=>r.json()),
-  fetch("translations.json").then(r=>r.ok?r.json():{}).catch(()=>({})),
+  fetch("models.json",{cache:"no-cache"}).then(r=>r.json()),
+  fetch("translations.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({})),
 ]).then(([d,tx])=>{
   MODELS = d.models; TX = tx||{};
-  const txn = Object.keys(TX).length;
+  const txn = MODELS.filter(m=>TX[m.id]?.desc_ja && TX[m.id]?.good_at).length;
   $("meta").innerHTML =
     `<span class="stat"><b>${d.count}</b> モデル</span>`+
     `<span class="stat"><b>${new Set(MODELS.map(m=>m.provider)).size}</b> プロバイダ</span>`+
