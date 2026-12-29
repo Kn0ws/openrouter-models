@@ -1,6 +1,6 @@
-# OpenRouter モデルカタログ（全834モデル）
+# OpenRouter モデルカタログ（全827モデル）
 
-- 取得日時: 2026-12-28T06:35:41
+- 取得日時: 2026-12-29T06:27:23
 - プロバイダ数: 102 / 無料枠あり: 32
 
 ## プロバイダ別サマリ
@@ -8,11 +8,11 @@
 | Provider | モデル数 | 最安入力($/1M) | 最高入力($/1M) | 最大Context |
 |---|--:|--:|--:|--:|
 | openai | 119 | 0.01 | 40.00 | 1,050,000 |
-| google | 79 | 0.00 | 4.00 | 1,048,576 |
+| google | 75 | 0.00 | 4.00 | 1,048,576 |
 | qwen | 72 | 0.01 | 4.00 | 1,048,576 |
 | mistralai | 40 | 0.03 | 2.00 | 1,048,576 |
-| anthropic | 38 | 0.05 | 15.00 | 1,000,000 |
-| deepseek | 22 | 0.02 | 1.42 | 1,048,576 |
+| anthropic | 37 | 0.05 | 15.00 | 1,000,000 |
+| deepseek | 22 | 0.01 | 1.42 | 1,048,576 |
 | z-ai | 21 | 0.00 | 1.95 | 1,048,576 |
 | recraft | 19 | — | — | 65,536 |
 | cohere | 17 | 0.02 | 2.50 | 256,000 |
@@ -21,7 +21,7 @@
 | meta | 16 | 0.07 | 4.00 | 1,048,576 |
 | microsoft | 16 | 0.04 | 5.00 | 32,768 |
 | nvidia | 15 | 0.00 | 0.25 | 1,048,576 |
-| perplexity | 14 | 0.00 | 3.00 | 262,144 |
+| perplexity | 13 | 0.00 | 3.00 | 262,144 |
 | minimax | 13 | 0.09 | 2.30 | 1,048,576 |
 | black-forest-labs | 11 | — | — | 67,344 |
 | fish-audio | 11 | 0.00 | 0.00 | 0 |
@@ -40,7 +40,6 @@
 | alibaba | 6 | — | — | 0 |
 | thinkingmachines | 6 | 0.02 | 1.20 | 1,048,576 |
 | aion-labs | 6 | 0.70 | 3.00 | 262,144 |
-| ~perplexity | 5 | 0.00 | 0.02 | 262,144 |
 | scaledown | 5 | 0.00 | 0.04 | 1,000,000 |
 | cloudflare | 5 | 0.04 | 0.24 | 65,537 |
 | morph | 5 | 0.04 | 0.90 | 262,144 |
@@ -49,13 +48,14 @@
 | ~openai | 5 | 0.10 | 8.00 | 1,050,000 |
 | ~z-ai | 5 | 0.00 | 1.80 | 1,048,576 |
 | sentence-transformers | 5 | 0.01 | 0.01 | 512 |
+| ~perplexity | 4 | 0.00 | 0.02 | 262,144 |
 | stepfun | 4 | 0.20 | 1.00 | 1,048,576 |
 | assemblyai | 4 | — | — | 0 |
 | inclusionai | 4 | 0.12 | 0.50 | 1,048,576 |
 | xiaomi | 4 | 0.14 | 4.35 | 1,048,576 |
 | respan | 4 | 0.00 | 0.02 | 131,072 |
 | krea | 4 | — | — | 65,536 |
-| ~deepseek | 4 | 0.02 | 0.77 | 1,048,576 |
+| ~deepseek | 4 | 0.01 | 0.77 | 1,048,576 |
 | sakana | 4 | 1.90 | 5.00 | 1,000,000 |
 | ~anthropic | 4 | 0.10 | 8.00 | 1,000,000 |
 | typesafe | 3 | 0.02 | 0.04 | 262,144 |
@@ -105,7 +105,7 @@
 | canopylabs | 1 | — | — | 4,096 |
 | hexgrad | 1 | — | — | 4,096 |
 | writer | 1 | 0.60 | 0.60 | 1,040,000 |
-| cognitivecomputations | 1 | 0.20 | 0.20 | 128,000 |
+| cognitivecomputations | 1 | 0.10 | 0.10 | 128,000 |
 | tngtech | 1 | 1.00 | 1.00 | 131,072 |
 | sao10k | 1 | 0.04 | 0.04 | 8,192 |
 | gryphe | 1 | 0.08 | 0.08 | 4,096 |
@@ -442,7 +442,7 @@ LingDT Decision Fast 1.0 is a Ling-based decision model from Ant Digital. It is 
 
 It answers choice, score, and yes/no questions, and can also extract text spans with confidence values for up to 96 named fields in a single request. Context limits are 32,768 tokens per question and 65,536 tokens total across multiple questions in a single request.
 
-### ▎anthropic（38）
+### ▎anthropic（37）
 
 #### Anthropic: Claude Fable 5
 
@@ -644,20 +644,6 @@ Access requires an Anthropic-verified organization; on OpenRouter it is availabl
 - **Knowledge cutoff**: 2025-01-31T00:00:00.000Z
 - **登録日**: 2025-08-05
 - **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, top_k, stop, tools, tool_choice
-
-Claude Opus 4.1 is an updated version of Anthropic’s flagship model, offering improved performance in coding, reasoning, and agentic tasks. It achieves 74.5% on SWE-bench Verified and shows notable gains in multi-file code refactoring, debugging precision, and detail-oriented reasoning. The model supports extended thinking up to 64K tokens and is optimized for tasks involving research, data analysis, and tool-assisted reasoning.
-
-#### Anthropic: Claude Opus 4.1 (batch)
-
-- **ID**: `anthropic/claude-opus-4.1:batch`
-- **Provider**: anthropic
-- **Context**: 200K (200,000) tok / max出力 32,000 tok
-- **Modality**: text+image+file->text  (in: text,image,file → out: text)
-- **Pricing**: 入力 $7.50/1M · 出力 $37.50/1M · キャッシュ読 $0.75/1M · キャッシュ書 $9.38/1M · Web検索 $0.01 · Web Search $10/1K calls
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
-- **Knowledge cutoff**: 2025-01-31T00:00:00.000Z
-- **登録日**: 2025-08-05
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, stop, tools, tool_choice, structured_outputs, response_format
 
 Claude Opus 4.1 is an updated version of Anthropic’s flagship model, offering improved performance in coding, reasoning, and agentic tasks. It achieves 74.5% on SWE-bench Verified and shows notable gains in multi-file code refactoring, debugging precision, and detail-oriented reasoning. The model supports extended thinking up to 64K tokens and is optimized for tasks involving research, data analysis, and tool-assisted reasoning.
 
@@ -1662,7 +1648,7 @@ Clef Omni is the mixture-of-experts member of Cloudflare's open-source Clef deci
 - **Provider**: cognitivecomputations
 - **Context**: 128K (128,000) tok / max出力 8,192 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.2/1M · 出力 $0.9/1M
+- **Pricing**: 入力 $0.1/1M · 出力 $0.45/1M
 - **Capabilities**: JSON mode
 - **Knowledge cutoff**: 2024-04-30T23:59:59.000Z
 - **登録日**: 2025-07-09
@@ -2179,11 +2165,11 @@ It is suited for coding, terminal, and computer-use agents, along with long-hori
 - **Provider**: deepseek
 - **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.045/1M · 出力 $0.25/1M · キャッシュ読 $0.0025/1M
+- **Pricing**: 入力 $0.04/1M · 出力 $0.3/1M · キャッシュ読 $0.0111/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-10-17
 - **HF**: `deepseek-ai/DeepSeek-V4.1-Flash-1017`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, max_tokens, top_p, frequency_penalty, logit_bias, min_p, presence_penalty, repetition_penalty, seed, stop, top_k, response_format, tools, tool_choice, logprobs, top_logprobs, structured_outputs, strict_tool_schemas, parallel_tool_calls
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, min_p, frequency_penalty, presence_penalty, repetition_penalty, stop, seed, max_tokens, logit_bias, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, strict_tool_schemas, parallel_tool_calls
 
 DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative to the model's total size. Image understanding is native to the architecture, with visual and text embeddings trained jointly from the start of pre-training rather than added afterward as in the earlier experimental [V4 Flash Vision …
 
@@ -2219,13 +2205,13 @@ DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash
 
 - **ID**: `deepseek/deepseek-v4.1-flash-1214`
 - **Provider**: deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.02/1M · 出力 $0.1/1M · キャッシュ読 $0.018/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
+- **Pricing**: 入力 $0.015/1M · 出力 $0.06/1M · キャッシュ読 $0.0003/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs
 - **登録日**: 2026-12-14
 - **HF**: `deepseek-ai/DeepSeek-V4.1-Flash-1214`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, frequency_penalty, presence_penalty, stop, seed, max_tokens, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, reasoning_effort, stop, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
 
 DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks in fewer rounds. DeepSeek reports shorter completion times than [Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) on multi-step coding and terminal tasks at similar output lengths.
 
@@ -2235,7 +2221,7 @@ DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents an
 - **Provider**: deepseek
 - **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.023/1M · 出力 $0.135/1M · キャッシュ読 $0.001/1M
+- **Pricing**: 入力 $0.038/1M · 出力 $0.135/1M · キャッシュ読 $0.002/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-12-14
 - **HF**: `deepseek-ai/DeepSeek-V4.1-Flash-1214`
@@ -2606,7 +2592,7 @@ Transcribe 1 Pro is a speech-to-text model from Fish Audio tuned for interviews,
 
 Transcribe 2 Pro is Fish Audio's next-generation speech-to-text model, with improved accuracy and multilingual support over Transcribe 1 Pro.
 
-### ▎google（79）
+### ▎google（75）
 
 #### Google: Chirp 3
 
@@ -2657,20 +2643,6 @@ Gemini 2.5 Flash-Lite is a lightweight reasoning model in the Gemini 2.5 family,
 - **登録日**: 2026-11-20
 
 Gemini 2.5 Flash TTS is a text-to-speech model from Google. It turns text into single-speaker or multi-speaker audio, with style, pace, and tone steered by natural-language instructions in the prompt, and supports the 30 prebuilt Gemini voices. It is the lower-cost, lower-latency tier of the 2.5 TTS family.
-
-#### Google: Gemini 2.5 Pro Preview 06-05
-
-- **ID**: `google/gemini-2.5-pro-preview`
-- **Provider**: google
-- **Context**: 1.04858M (1,048,576) tok / max出力 65,536 tok
-- **Modality**: text+image+file+audio->text  (in: text,image,file,audio → out: text)
-- **Pricing**: 入力 $1.25/1M · 出力 $10.00/1M · キャッシュ読 $0.125/1M · キャッシュ書 $0.375/1M · 推論 $10.00/1M · 画像 $1.25e-06/枚 · 音声 $1.25/1M · Web検索 $0.014
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
-- **Knowledge cutoff**: 2025-01-31T23:59:59.000Z
-- **登録日**: 2025-06-05
-- **対応パラメータ**: reasoning, include_reasoning, structured_outputs, response_format, max_tokens, temperature, top_p, seed, tools, tool_choice, stop
-
-Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy and nuanced context handling. Gemini 2.5 Pro achieves top-tier performance on multiple benchmarks, including first-place positioning on the LMArena leaderboard, reflecting superior human-preference alignment and complex problem-solving abilities.
 
 #### Google: Gemini 2.5 Pro TTS
 
@@ -2728,21 +2700,6 @@ Nano Banana Pro is Google’s most advanced image-generation and editing model, 
 
 It offers industry-leading text rendering in images (including long passages and multilingual layouts), consistent multi-image blending, and accurate identity preservation across up to five subjects. Nano Banana Pro adds fine-grained creative controls such as localized edits, lighting and …
 
-#### Google: Nano Banana Pro (Gemini 3 Pro Image Preview)
-
-- **ID**: `google/gemini-3-pro-image-preview`
-- **Provider**: google
-- **Context**: 65K (65,536) tok / max出力 32,768 tok
-- **Modality**: text+image->text+image  (in: text,image → out: text,image)
-- **Pricing**: 入力 $2.00/1M · 出力 $12.00/1M · キャッシュ読 $0.2/1M · キャッシュ書 $0.375/1M · 推論 $12.00/1M · 画像 $2e-06/枚 · 音声 $2.00/1M · Web検索 $0.014 · Web Search $14/1K calls
-- **Capabilities**: Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
-- **登録日**: 2025-11-20
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, seed, response_format, stop, structured_outputs
-
-Nano Banana Pro is Google’s most advanced image-generation and editing model, built on Gemini 3 Pro. It extends the original Nano Banana with significantly improved multimodal reasoning, real-world grounding, and high-fidelity visual synthesis. The model generates context-rich graphics, from infographics and diagrams to cinematic composites, and can incorporate real-time information via Search grounding.
-
-It offers industry-leading text rendering in images (including long passages and multilingual layouts), consistent multi-image blending, and accurate identity preservation across up to five subjects. Nano Banana Pro adds fine-grained creative controls such as localized edits, lighting and …
-
 #### Google: Nano Banana 2 (Gemini 3.1 Flash Image)
 
 - **ID**: `google/gemini-3.1-flash-image`
@@ -2755,19 +2712,6 @@ It offers industry-leading text rendering in images (including long passages and
 - **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, seed, response_format, structured_outputs
 
 Gemini 3.1 Flash Image, a.k.a. "Nano Banana 2," is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed. It combines advanced contextual understanding with fast, cost-efficient inference, making complex image generation and iterative edits significantly more accessible. Aspect ratios can be controlled with the [image_config API Parameter](https://openrouter.ai/docs/features/multimodal/image-generation#image-aspect-ratio-configuration)
-
-#### Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)
-
-- **ID**: `google/gemini-3.1-flash-image-preview`
-- **Provider**: google
-- **Context**: 65K (65,536) tok / max出力 65,536 tok
-- **Modality**: text+image->text+image  (in: text,image → out: text,image)
-- **Pricing**: 入力 $0.5/1M · 出力 $3.00/1M · Web検索 $0.014 · Web Search $14/1K calls
-- **Capabilities**: Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
-- **登録日**: 2026-02-26
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, seed, response_format, structured_outputs
-
-Gemini 3.1 Flash Image Preview, a.k.a. "Nano Banana 2," is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed. It combines advanced contextual understanding with fast, cost-efficient inference, making complex image generation and iterative edits significantly more accessible. Aspect ratios can be controlled with the [image_config API Parameter](https://openrouter.ai/docs/features/multimodal/image-generation#image-aspect-ratio-configuration)
 
 #### Google: Gemini 3.1 Flash Lite
 
@@ -2815,19 +2759,6 @@ A single drop-in API handles text-to-image, image editing, and multi-image compo
 Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) is Google's fastest, most cost-efficient Gemini image model, built for high-velocity developer pipelines and rapid-fire visual exploration. It delivers text-to-image generation in roughly 4 seconds — about 2.7× faster than Gemini 3.1 Flash Image — while keeping the character consistency, precise editing, and real-world knowledge of the Nano Banana family.
 
 A single drop-in API handles text-to-image, image editing, and multi-image composition. As a multimodal model it also returns text alongside images. Outputs are generated at 1K resolution across 14 aspect ratios and carry an invisible SynthID watermark so they can be identified as …
-
-#### Google: Gemini 3.1 Flash Lite Preview
-
-- **ID**: `google/gemini-3.1-flash-lite-preview`
-- **Provider**: google
-- **Context**: 1.04858M (1,048,576) tok / max出力 65,536 tok
-- **Modality**: text+image+file+audio+video->text  (in: text,image,file,audio,video → out: text)
-- **Pricing**: 入力 $0.25/1M · 出力 $1.50/1M · キャッシュ読 $0.025/1M · キャッシュ書 $0.0833/1M · 推論 $1.50/1M · 画像 $2.5e-07/枚 · 音声 $0.5/1M · Web検索 $0.014 · Web Search $14/1K calls
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
-- **登録日**: 2026-03-03
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, seed, response_format, structured_outputs, tool_choice, tools
-
-Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality and approaches Gemini 2.5 Flash performance across key capabilities. Improvements span audio input/ASR, RAG snippet ranking, translation, data extraction, and code completion. Supports full thinking levels (minimal, low, medium, high) for fine-grained cost/performance trade-offs. Priced at half the cost of Gemini 3 Flash.
 
 #### Google: Gemini 3.1 Flash Lite (batch)
 
@@ -3554,7 +3485,7 @@ Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from G
 - **Provider**: google
 - **Context**: 262K (262,144) tok / max出力 16,384 tok
 - **Modality**: text+image+video->text  (in: text,image,video → out: text)
-- **Pricing**: 入力 $0.069/1M · 出力 $0.116/1M · キャッシュ読 $0.034/1M
+- **Pricing**: 入力 $0.085/1M · 出力 $0.143/1M · キャッシュ読 $0.043/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-04-02
 - **HF**: `google/gemma-4-31B-it`
@@ -4308,12 +4239,12 @@ Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [
 - **Provider**: meta
 - **Context**: 1.04858M (1,048,576) tok / max出力 65,536 tok
 - **Modality**: text+image+video->text  (in: text,image,video → out: text)
-- **Pricing**: 入力 $0.29/1M · 出力 $1.20/1M · キャッシュ読 $0.039/1M
+- **Pricing**: 入力 $0.27/1M · 出力 $1.08/1M · キャッシュ読 $0.036/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **Knowledge cutoff**: 2026-02-28T00:00:00.000Z
 - **登録日**: 2026-12-18
 - **HF**: `meta-models/Muse-Glimmer-1.5-30B`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, seed, stop, top_k, top_p, presence_penalty, reasoning_effort, frequency_penalty, repetition_penalty, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, response_format, structured_outputs, repetition_penalty, seed, tools, parallel_tool_calls, logprobs, top_logprobs, tool_choice
 
 Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with Muse Glimmer 1.0 it completes complex coding and multi-step agent tasks more reliably, uses shorter reasoning traces and more concise tool-call sequences, handles 1M+ token contexts, and accepts text, image, and video input.
 
@@ -4939,13 +4870,13 @@ Trained as a native multimodal model on interleaved data and tuned for multi-tur
 
 - **ID**: `minimax/minimax-m3.1-flash`
 - **Provider**: minimax
-- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 524,288 tok
 - **Modality**: text+image+video->text  (in: text,image,video → out: text)
-- **Pricing**: 入力 $0.09/1M · 出力 $0.45/1M · キャッシュ読 $0.0075/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
+- **Pricing**: 入力 $0.09/1M · 出力 $0.38/1M · キャッシュ読 $0.009/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-10-19
 - **HF**: `MiniMaxAI/MiniMax-M3.1-Flash`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, presence_penalty, repetition_penalty, frequency_penalty, stop, top_p, structured_outputs, tools, tool_choice, response_format, parallel_tool_calls
+- **対応パラメータ**: reasoning, include_reasoning, frequency_penalty, logit_bias, max_tokens, min_p, presence_penalty, repetition_penalty, seed, stop, temperature, top_k, top_p, response_format, tools, tool_choice, structured_outputs, parallel_tool_calls
 
 MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex, multi-step co-work automation, understanding real codebases, fixing bugs, and building features, and visual understanding and creation, including frontend and presentation creation. It is an open-weight mixture-of-experts model with 23B active / 428B total parameters.
 
@@ -7925,7 +7856,7 @@ Perceptron Mk1.5 is Perceptron's embodied reasoning model for physical agents. I
 
 It supports graded reasoning through the standard reasoning controls, function tool calling, and structured outputs via JSON Schema. Structured annotations are emitted inline with text only when requested via the `annotation_format` parameter (`"point"`, `"box"`, or `"polygon"` for spatial localization on images, `"clip"` for temporal segments in video). Video soundtracks are analyzed only when enabled per request via …
 
-### ▎perplexity（14）
+### ▎perplexity（13）
 
 #### Perplexity: Guardian 1 Decider
 
@@ -7937,20 +7868,6 @@ It supports graded reasoning through the standard reasoning controls, function t
 - **登録日**: 2026-12-16
 
 Guardian 1 Decider is a decision model from Perplexity for cybersecurity. Instead of generating text, it reads content passed as `state` (text, JSON, or images) and returns typed, probabilistic answers to one or more named questions in a single request: the probability of yes for a yes/no question (`noul`), a probability for each option (`choice`), or a probability for each level of an ordered rubric (`score`).
-
-#### Perplexity: Decider Flash V1.2
-
-- **ID**: `perplexity/pplx-decider-flash-v1.2`
-- **Provider**: perplexity
-- **Context**: 262K (262,144) tok
-- **Modality**: text+image->decisions  (in: text,image → out: decisions)
-- **Pricing**: 入力 $0.01/1M · 出力 無料/1M
-- **登録日**: 2026-10-16
-- **HF**: `perplexity-ai/pplx-decider-flash-v1.2`
-
-Decider Flash V1.2 is a 4B-parameter decision model from Perplexity, a smaller, lower-cost sibling of [Decider V1.2](/perplexity/pplx-decider-v1.2) with the same API contract. Instead of generating text, it reads content passed as `state` (text, JSON, or images) and returns typed, probabilistic answers to one or more named questions in a single request: the probability of yes for a yes/no question (`noul`), a probability for every option plus the most likely one (`choice`, up to 255 options), or a probability for every level of an ordered rubric plus the expected score (`score`).
-
-It suits high-volume classification, routing, and moderation where application code thresholds the returned …
 
 #### Perplexity: Decider Flash V1.3 (free)
 
@@ -8053,9 +7970,9 @@ Queries and documents use separate `input_type` modes, so send `query` for searc
 - **Context**: 127K (127,072) tok
 - **Modality**: text+image->text  (in: text,image → out: text)
 - **Pricing**: 入力 $1.00/1M · 出力 $1.00/1M · Web検索 $0.005 · Web Search $5/1K calls
-- **Capabilities**: Web検索
+- **Capabilities**: Structured outputs(JSONスキーマ), Web検索
 - **登録日**: 2025-01-27
-- **対応パラメータ**: max_tokens, temperature, top_p, top_k, frequency_penalty, presence_penalty, web_search_options
+- **対応パラメータ**: max_tokens, temperature, top_p, frequency_penalty, presence_penalty, structured_outputs, top_k, web_search_options
 
 Sonar is lightweight, affordable, fast, and simple to use — now featuring citations and the ability to customize sources. It is designed for companies seeking to integrate lightweight question-and-answer features optimized for speed.
 
@@ -8066,9 +7983,9 @@ Sonar is lightweight, affordable, fast, and simple to use — now featuring cita
 - **Context**: 128K (128,000) tok
 - **Modality**: text->text  (in: text → out: text)
 - **Pricing**: 入力 $2.00/1M · 出力 $8.00/1M · 推論 $3.00/1M · Web検索 $0.005 · Web Search $5/1K calls
-- **Capabilities**: Reasoning(思考), Reasoning出力, Web検索
+- **Capabilities**: Structured outputs(JSONスキーマ), Reasoning(思考), Reasoning出力, Web検索
 - **登録日**: 2025-03-07
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, top_k, frequency_penalty, presence_penalty, web_search_options
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, frequency_penalty, presence_penalty, structured_outputs, top_k, web_search_options
 
 Sonar Deep Research is a research-focused model designed for multi-step retrieval, synthesis, and reasoning across complex topics. It autonomously searches, reads, and evaluates sources, refining its approach as it gathers information. This enables comprehensive report generation across domains like finance, technology, health, and current events.
 
@@ -8085,7 +8002,7 @@ Notes on Pricing ([Source](https://docs.perplexity.ai/guides/pricing#detailed-pr
 - **Pricing**: 入力 $3.00/1M · 出力 $15.00/1M · Web検索 $0.005 · Web Search $5/1K calls
 - **Capabilities**: Web検索
 - **登録日**: 2025-03-07
-- **対応パラメータ**: max_tokens, temperature, top_p, top_k, frequency_penalty, presence_penalty, web_search_options
+- **対応パラメータ**: max_tokens, temperature, top_p, frequency_penalty, presence_penalty, top_k, web_search_options
 
 Note: Sonar Pro pricing includes Perplexity search pricing. See [details here](https://docs.perplexity.ai/guides/pricing#detailed-pricing-breakdown-for-sonar-reasoning-pro-and-sonar-pro)
 
@@ -8100,7 +8017,7 @@ For enterprises seeking more advanced capabilities, the Sonar Pro API can handle
 - **Pricing**: 入力 $3.00/1M · 出力 $15.00/1M · Web検索 $0.018 · Web Search $18/1K calls
 - **Capabilities**: Structured outputs(JSONスキーマ), Reasoning(思考), Reasoning出力, Web検索
 - **登録日**: 2025-10-30
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, top_k, frequency_penalty, presence_penalty, web_search_options, structured_outputs
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, frequency_penalty, presence_penalty, structured_outputs, top_k, web_search_options
 
 Exclusively available on the OpenRouter API, Sonar Pro's new Pro Search mode is Perplexity's most advanced agentic search system. It is designed for deeper reasoning and analysis. Pricing is based on tokens plus $18 per thousand requests. This model powers the Pro Search mode on the Perplexity platform.
 
@@ -8113,9 +8030,9 @@ Sonar Pro Search adds autonomous, multi-step reasoning to Sonar Pro. So, instead
 - **Context**: 128K (128,000) tok
 - **Modality**: text+image->text  (in: text,image → out: text)
 - **Pricing**: 入力 $2.00/1M · 出力 $8.00/1M · Web検索 $0.005 · Web Search $5/1K calls
-- **Capabilities**: Reasoning(思考), Reasoning出力, Web検索
+- **Capabilities**: Structured outputs(JSONスキーマ), Reasoning(思考), Reasoning出力, Web検索
 - **登録日**: 2025-03-07
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, top_k, frequency_penalty, presence_penalty, web_search_options
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, frequency_penalty, presence_penalty, structured_outputs, top_k, web_search_options
 
 Note: Sonar Pro pricing includes Perplexity search pricing. See [details here](https://docs.perplexity.ai/guides/pricing#detailed-pricing-breakdown-for-sonar-reasoning-pro-and-sonar-pro)
 
@@ -11018,7 +10935,7 @@ GLM-5.1 delivers a major leap in coding capability, with particularly significan
 - **Provider**: z-ai
 - **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.007/1M · 出力 $5.80/1M · キャッシュ読 $0.006/1M
+- **Pricing**: 入力 $0.065/1M · 出力 $5.20/1M · キャッシュ読 $0.055/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-06-16
 - **HF**: `zai-org/GLM-5.2`
@@ -11264,12 +11181,12 @@ This model always redirects to the latest model in the Claude Sonnet family.
 
 - **ID**: `~deepseek/deepseek-flash-latest`
 - **Provider**: ~deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.02/1M · 出力 $0.1/1M · キャッシュ読 $0.018/1M
+- **Pricing**: 入力 $0.015/1M · 出力 $0.06/1M · キャッシュ読 $0.0003/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-09-14
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, frequency_penalty, presence_penalty, stop, seed, max_tokens, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls, repetition_penalty, logit_bias, top_k, min_p, strict_tool_schemas, reasoning_effort, max_completion_tokens
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, reasoning_effort, stop, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, frequency_penalty, presence_penalty, seed, parallel_tool_calls, logit_bias, min_p, repetition_penalty, top_k, strict_tool_schemas, max_completion_tokens
 
 This model always redirects to the latest model in the DeepSeek Flash family.
 
@@ -11523,7 +11440,7 @@ This model always redirects to the latest model in the GPT Sol family.
 
 This model always redirects to the latest model in the GPT Terra family.
 
-### ▎~perplexity（5）
+### ▎~perplexity（4）
 
 #### Perplexity: Guardian Decider Latest
 
@@ -11535,17 +11452,6 @@ This model always redirects to the latest model in the GPT Terra family.
 - **登録日**: 2026-12-15
 
 This model always redirects to the latest model in the Guardian Decider family.
-
-#### Perplexity: Decider Flash Latest
-
-- **ID**: `~perplexity/pplx-decider-flash-latest`
-- **Provider**: ~perplexity
-- **Context**: 262K (262,144) tok
-- **Modality**: text+image->decisions  (in: text,image → out: decisions)
-- **Pricing**: 入力 $0.01/1M · 出力 無料/1M
-- **登録日**: 2026-10-16
-
-This model always redirects to the latest model in the Decider Flash family.
 
 #### Perplexity: Decider Flash Latest (free)
 
