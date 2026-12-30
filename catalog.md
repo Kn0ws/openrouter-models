@@ -1,6 +1,6 @@
 # OpenRouter モデルカタログ（全827モデル）
 
-- 取得日時: 2026-12-29T06:27:23
+- 取得日時: 2026-12-30T06:27:20
 - プロバイダ数: 102 / 無料枠あり: 32
 
 ## プロバイダ別サマリ
@@ -52,7 +52,7 @@
 | stepfun | 4 | 0.20 | 1.00 | 1,048,576 |
 | assemblyai | 4 | — | — | 0 |
 | inclusionai | 4 | 0.12 | 0.50 | 1,048,576 |
-| xiaomi | 4 | 0.14 | 4.35 | 1,048,576 |
+| xiaomi | 4 | 0.07 | 4.35 | 1,048,576 |
 | respan | 4 | 0.00 | 0.02 | 131,072 |
 | krea | 4 | — | — | 65,536 |
 | ~deepseek | 4 | 0.01 | 0.77 | 1,048,576 |
@@ -295,7 +295,7 @@ Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent
 - **Provider**: amazon
 - **Context**: 1.04858M (1,048,576) tok / max出力 131,072 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.5/1M · 出力 $1.34/1M · キャッシュ読 $0.015/1M
+- **Pricing**: 入力 $0.467/1M · 出力 $1.37/1M · キャッシュ読 $0.015/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-12-01
 - **HF**: `Amazon-FMR/Ergo`
@@ -2120,10 +2120,10 @@ It is suited for document and chart understanding, visual question answering, an
 - **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
 - **Modality**: text->text  (in: text → out: text)
 - **Pricing**: 入力 $0.89/1M · 出力 $1.51/1M · キャッシュ読 $0.2/1M
-- **Capabilities**: Function calling, Tool choice, JSON mode, Reasoning(思考), Reasoning出力
+- **Capabilities**: Function calling, Tool choice, JSON mode, Reasoning(思考), Reasoning出力, logprobs
 - **登録日**: 2026-04-24
 - **HF**: `deepseek-ai/DeepSeek-V4-Pro`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, stop, max_tokens, logit_bias, frequency_penalty, presence_penalty, repetition_penalty, tools, tool_choice, response_format, parallel_tool_calls
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, stop, max_tokens, logit_bias, frequency_penalty, presence_penalty, repetition_penalty, response_format, tools, tool_choice, parallel_tool_calls, logprobs, top_logprobs
 
 DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.
 
@@ -2219,13 +2219,13 @@ DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents an
 
 - **ID**: `deepseek/deepseek-v4.1-flash-1214:batch`
 - **Provider**: deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 384,000 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.038/1M · 出力 $0.135/1M · キャッシュ読 $0.002/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
+- **Pricing**: 入力 $0.05/1M · 出力 $0.15/1M · キャッシュ読 無料/1M
+- **Capabilities**: Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-12-14
 - **HF**: `deepseek-ai/DeepSeek-V4.1-Flash-1214`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, stop, top_p, top_k, min_p, frequency_penalty, presence_penalty, repetition_penalty, seed, logit_bias, parallel_tool_calls, response_format, structured_outputs, tools, tool_choice
+- **対応パラメータ**: reasoning, include_reasoning, frequency_penalty, max_tokens, presence_penalty, seed, stop, temperature, top_k, top_p
 
 DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks in fewer rounds. DeepSeek reports shorter completion times than [Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) on multi-step coding and terminal tasks at similar output lengths.
 
@@ -3485,7 +3485,7 @@ Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from G
 - **Provider**: google
 - **Context**: 262K (262,144) tok / max出力 16,384 tok
 - **Modality**: text+image+video->text  (in: text,image,video → out: text)
-- **Pricing**: 入力 $0.085/1M · 出力 $0.143/1M · キャッシュ読 $0.043/1M
+- **Pricing**: 入力 $0.079/1M · 出力 $0.132/1M · キャッシュ読 $0.039/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-04-02
 - **HF**: `google/gemma-4-31B-it`
@@ -4237,14 +4237,14 @@ Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [
 
 - **ID**: `meta/muse-glimmer-1.5`
 - **Provider**: meta
-- **Context**: 1.04858M (1,048,576) tok / max出力 65,536 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 471,859 tok
 - **Modality**: text+image+video->text  (in: text,image,video → out: text)
-- **Pricing**: 入力 $0.27/1M · 出力 $1.08/1M · キャッシュ読 $0.036/1M
+- **Pricing**: 入力 $0.26/1M · 出力 $1.08/1M · キャッシュ読 $0.035/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **Knowledge cutoff**: 2026-02-28T00:00:00.000Z
 - **登録日**: 2026-12-18
 - **HF**: `meta-models/Muse-Glimmer-1.5-30B`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, response_format, structured_outputs, repetition_penalty, seed, tools, parallel_tool_calls, logprobs, top_logprobs, tool_choice
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, seed, stop, top_k, top_p, presence_penalty, reasoning_effort, frequency_penalty, repetition_penalty, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls
 
 Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with Muse Glimmer 1.0 it completes complex coding and multi-step agent tasks more reliably, uses shorter reasoning traces and more concise tool-call sequences, handles 1M+ token contexts, and accepts text, image, and video input.
 
@@ -5685,12 +5685,12 @@ Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model a
 
 - **ID**: `moonshotai/kimi-k3.2-flash`
 - **Provider**: moonshotai
-- **Context**: 1.04858M (1,048,576) tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 943,718 tok
 - **Modality**: text+image+video->text  (in: text,image,video → out: text)
 - **Pricing**: 入力 $0.3/1M · 出力 $1.20/1M · キャッシュ読 $0.006/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
 - **登録日**: 2026-12-25
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, structured_outputs, response_format, tool_choice, tools, logprobs, top_logprobs
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, stop, temperature, top_p, response_format, structured_outputs, tools, tool_choice, parallel_tool_calls
 
 Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work such as coding assistance, research, browser automation and other agentic workflows, and it reads images and video natively alongside text.
 
@@ -10156,13 +10156,13 @@ HY-World 2.1 Panorama is a 360-degree panorama generation model from Tencent, pa
 
 - **ID**: `tencent/hy4`
 - **Provider**: tencent
-- **Context**: 1.04858M (1,048,576) tok / max出力 65,536 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 64,000 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
 - **Pricing**: 入力 $0.417/1M · 出力 $1.25/1M · キャッシュ読 $0.021/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
 - **登録日**: 2026-11-04
 - **HF**: `tencent/Hy4`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, stop, max_completion_tokens, reasoning_effort, max_tokens, response_format, structured_outputs, tools, tool_choice
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, top_k, response_format, structured_outputs, tools, tool_choice
 
 The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity tasks. It also introduces visual understanding for the first time.
 
@@ -10329,13 +10329,13 @@ Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Mac
 
 - **ID**: `thinkingmachines/inkling-2-small`
 - **Provider**: thinkingmachines
-- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 40,960 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.15/1M · 出力 $0.5/1M · キャッシュ読 $0.03/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
+- **Pricing**: 入力 $0.19/1M · 出力 $1.50/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-11-09
 - **HF**: `thinkingmachines/Inkling-2-Small`
-- **対応パラメータ**: reasoning, include_reasoning, reasoning_effort, max_tokens, temperature, top_p, top_k, min_p, stop, seed, frequency_penalty, presence_penalty, repetition_penalty, logit_bias, response_format, structured_outputs, tools, logprobs, top_logprobs, tool_choice, parallel_tool_calls
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, seed, frequency_penalty, presence_penalty, logit_bias, response_format, structured_outputs, tools, tool_choice, parallel_tool_calls
 
 Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second Inkling generation. It was trained with reinforcement learning on long-horizon coding tasks across many agent harnesses, and is suited for agentic coding, autonomous research, agentic knowledge work and retrieval-augmented generation, with English and general multilingual support. It accepts text and image input (no audio), supports tool calling and variable reasoning effort, and has a 1M-token context window.
 
@@ -10759,7 +10759,7 @@ Grok Voice TTS 1.0 is a text-to-speech model from SpaceXSI. It converts text int
 - **Provider**: xiaomi
 - **Context**: 1.04858M (1,048,576) tok / max出力 131,072 tok
 - **Modality**: text+image+audio+video->text  (in: text,image,audio,video → out: text)
-- **Pricing**: 入力 $0.14/1M · 出力 $0.28/1M · キャッシュ読 $0.0028/1M
+- **Pricing**: 入力 $0.07/1M · 出力 $0.14/1M · キャッシュ読 $0.0014/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), Reasoning(思考), Reasoning出力
 - **登録日**: 2026-09-21
 - **HF**: `XiaomiMiMo/MiMo-V2.6-Flash-RL`
@@ -11186,7 +11186,7 @@ This model always redirects to the latest model in the Claude Sonnet family.
 - **Pricing**: 入力 $0.015/1M · 出力 $0.06/1M · キャッシュ読 $0.0003/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-09-14
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, reasoning_effort, stop, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, frequency_penalty, presence_penalty, seed, parallel_tool_calls, logit_bias, min_p, repetition_penalty, top_k, strict_tool_schemas, max_completion_tokens
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, reasoning_effort, stop, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, frequency_penalty, presence_penalty, seed, parallel_tool_calls, repetition_penalty, logit_bias, top_k, min_p, strict_tool_schemas, max_completion_tokens
 
 This model always redirects to the latest model in the DeepSeek Flash family.
 
