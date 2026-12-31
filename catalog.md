@@ -1,7 +1,7 @@
-# OpenRouter モデルカタログ（全827モデル）
+# OpenRouter モデルカタログ（全823モデル）
 
-- 取得日時: 2026-12-30T06:27:20
-- プロバイダ数: 102 / 無料枠あり: 32
+- 取得日時: 2026-12-31T06:28:25
+- プロバイダ数: 102 / 無料枠あり: 31
 
 ## プロバイダ別サマリ
 
@@ -12,24 +12,24 @@
 | qwen | 72 | 0.01 | 4.00 | 1,048,576 |
 | mistralai | 40 | 0.03 | 2.00 | 1,048,576 |
 | anthropic | 37 | 0.05 | 15.00 | 1,000,000 |
-| deepseek | 22 | 0.01 | 1.42 | 1,048,576 |
+| deepseek | 22 | 0.03 | 1.42 | 1,048,576 |
 | z-ai | 21 | 0.00 | 1.95 | 1,048,576 |
-| recraft | 19 | — | — | 65,536 |
+| recraft | 18 | — | — | 65,536 |
 | cohere | 17 | 0.02 | 2.50 | 256,000 |
 | x-ai | 17 | 1.00 | 2.00 | 2,000,000 |
 | elevenlabs | 16 | — | — | 0 |
 | meta | 16 | 0.07 | 4.00 | 1,048,576 |
 | microsoft | 16 | 0.04 | 5.00 | 32,768 |
-| nvidia | 15 | 0.00 | 0.25 | 1,048,576 |
+| nvidia | 14 | 0.00 | 0.25 | 1,048,576 |
 | perplexity | 13 | 0.00 | 3.00 | 262,144 |
 | minimax | 13 | 0.09 | 2.30 | 1,048,576 |
 | black-forest-labs | 11 | — | — | 67,344 |
-| fish-audio | 11 | 0.00 | 0.00 | 0 |
 | amazon | 11 | 0.02 | 1.60 | 1,048,576 |
 | bytedance-seed | 11 | 0.10 | 0.50 | 262,144 |
 | tencent | 10 | 0.00 | 0.60 | 1,048,576 |
 | moonshotai | 9 | 0.19 | 2.70 | 1,048,576 |
 | inworld | 9 | 0.00 | 0.00 | 0 |
+| fish-audio | 9 | 0.00 | 0.00 | 0 |
 | heygen | 9 | 0.00 | 0.14 | 262,144 |
 | mongodb | 9 | 0.02 | 0.12 | 32,000 |
 | bytedance | 8 | 0.10 | 0.10 | 128,000 |
@@ -55,7 +55,7 @@
 | xiaomi | 4 | 0.07 | 4.35 | 1,048,576 |
 | respan | 4 | 0.00 | 0.02 | 131,072 |
 | krea | 4 | — | — | 65,536 |
-| ~deepseek | 4 | 0.01 | 0.77 | 1,048,576 |
+| ~deepseek | 4 | 0.03 | 0.77 | 1,048,576 |
 | sakana | 4 | 1.90 | 5.00 | 1,000,000 |
 | ~anthropic | 4 | 0.10 | 8.00 | 1,000,000 |
 | typesafe | 3 | 0.02 | 0.04 | 262,144 |
@@ -295,7 +295,7 @@ Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent
 - **Provider**: amazon
 - **Context**: 1.04858M (1,048,576) tok / max出力 131,072 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.467/1M · 出力 $1.37/1M · キャッシュ読 $0.015/1M
+- **Pricing**: 入力 $0.5/1M · 出力 $1.50/1M · キャッシュ読 $0.015/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-12-01
 - **HF**: `Amazon-FMR/Ergo`
@@ -2119,11 +2119,11 @@ It is suited for document and chart understanding, visual question answering, an
 - **Provider**: deepseek
 - **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.89/1M · 出力 $1.51/1M · キャッシュ読 $0.2/1M
-- **Capabilities**: Function calling, Tool choice, JSON mode, Reasoning(思考), Reasoning出力, logprobs
+- **Pricing**: 入力 $0.9/1M · 出力 $1.70/1M · キャッシュ読 $0.08/1M
+- **Capabilities**: Function calling, Tool choice, JSON mode, Reasoning(思考), Reasoning出力
 - **登録日**: 2026-04-24
 - **HF**: `deepseek-ai/DeepSeek-V4-Pro`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, stop, max_tokens, logit_bias, frequency_penalty, presence_penalty, repetition_penalty, response_format, tools, tool_choice, parallel_tool_calls, logprobs, top_logprobs
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, frequency_penalty, max_tokens, tools, tool_choice, response_format
 
 DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.
 
@@ -2149,7 +2149,7 @@ DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. Th
 - **Provider**: deepseek
 - **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.05/1M · 出力 $0.24/1M · キャッシュ読 $0.018/1M
+- **Pricing**: 入力 $0.05/1M · 出力 $0.24/1M · キャッシュ読 $0.024/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-09-10
 - **HF**: `deepseek-ai/DeepSeek-V4.1-Flash`
@@ -2205,13 +2205,13 @@ DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash
 
 - **ID**: `deepseek/deepseek-v4.1-flash-1214`
 - **Provider**: deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.015/1M · 出力 $0.06/1M · キャッシュ読 $0.0003/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs
+- **Pricing**: 入力 $0.028/1M · 出力 $0.15/1M · キャッシュ読 $0.018/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-12-14
 - **HF**: `deepseek-ai/DeepSeek-V4.1-Flash-1214`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, reasoning_effort, stop, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, frequency_penalty, presence_penalty, stop, seed, max_tokens, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls
 
 DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks in fewer rounds. DeepSeek reports shorter completion times than [Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) on multi-step coding and terminal tasks at similar output lengths.
 
@@ -2467,7 +2467,7 @@ Glimpse is a multimodal visual reasoning model from Elorian, built for visual un
 
 Ember-1 is a specialized reasoning model from Fireworks Research, built on [Kimi K3](https://openrouter.ai/moonshotai/kimi-k3). It is designed to make every token go further: it produces shorter reasoning traces, using roughly 40% fewer tokens than the base model while maintaining comparable quality across Fireworks' evaluations. It is suited for coding, knowledge work, and agentic workflows where reasoning cost and latency matter.
 
-### ▎fish-audio（11）
+### ▎fish-audio（9）
 
 #### Fish Audio: Drama 3
 
@@ -2492,17 +2492,6 @@ It supports multi-speaker scenes in one request, switching language mid-sentence
 - **登録日**: 2026-12-14
 
 Fish Audio's open-weight full-duplex speech-to-speech model, served over Fish Audio's OpenAI-compatible Realtime API and billed per hour of session time.
-
-#### Fish Audio: S1
-
-- **ID**: `fish-audio/s1`
-- **Provider**: fish-audio
-- **Context**: — tok
-- **Modality**: text->speech  (in: text → out: speech)
-- **Pricing**: UTF-8 Bytes $15/M UTF-8 bytes
-- **登録日**: 2026-07-29
-
-S1 is a multilingual text-to-speech model from Fish Audio. It is suited for voice applications that need broad emotional expression, using parenthetical controls to guide speaking style across its supported languages.
 
 #### Fish Audio: S2 Pro
 
@@ -2558,17 +2547,6 @@ S3 Pro is Fish Audio's flagship text-to-speech model for low-latency voice agent
 - **登録日**: 2026-11-30
 
 S3 Pro is Fish Audio's flagship text-to-speech model for low-latency voice agents, with improved naturalness, accuracy and multilingual support over S2.1 Pro.
-
-#### Fish Audio: Transcribe 1
-
-- **ID**: `fish-audio/transcribe-1`
-- **Provider**: fish-audio
-- **Context**: — tok
-- **Modality**: audio->transcription  (in: audio → out: transcription)
-- **Pricing**: Audio Seconds $0.0001/second
-- **登録日**: 2026-07-29
-
-Transcribe 1 is a speech-to-text model from Fish Audio. It is suited for audio transcription with automatic language detection and can return timestamped word-level segments when alignment details are requested.
 
 #### Fish Audio: Transcribe 1 Pro
 
@@ -3485,7 +3463,7 @@ Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from G
 - **Provider**: google
 - **Context**: 262K (262,144) tok / max出力 16,384 tok
 - **Modality**: text+image+video->text  (in: text,image,video → out: text)
-- **Pricing**: 入力 $0.079/1M · 出力 $0.132/1M · キャッシュ読 $0.039/1M
+- **Pricing**: 入力 $0.076/1M · 出力 $0.127/1M · キャッシュ読 $0.038/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-04-02
 - **HF**: `google/gemma-4-31B-it`
@@ -5845,7 +5823,7 @@ Nex-IC is a multimodal agentic model from Nex-AGI, built on [DeepSeek-V4.1-Flash
 - **Digital design and verification:** Scored 93.5 on HWE-Bench v1.1 and 88.1 on CVDP Verified (up from 92.6 and 86.9 for the base model).
 - …
 
-### ▎nvidia（15）
+### ▎nvidia（14）
 
 #### NVIDIA: Nemotron 3 Nano Omni (free)
 
@@ -5947,17 +5925,6 @@ Each answer takes a single forward pass, so it suits high-volume classification,
 - **登録日**: 2026-10-21
 
 Nemotron 3.5 Embed 1B is a multimodal embedding model from NVIDIA for multilingual retrieval over text and document page images (tables, charts, infographics). Queries are text and documents can be text, an image, or both. It returns 2048-dim vectors that can be truncated, and shares the text embedding space of Nemotron 3 Embed 1B.
-
-#### NVIDIA: Nemotron 3.5 Embed 8B (free)
-
-- **ID**: `nvidia/nemotron-3.5-embed-8b:free`
-- **Provider**: nvidia
-- **Context**: 32K (32,768) tok
-- **Modality**: text+image->embeddings  (in: text,image → out: embeddings)
-- **Pricing**: 入力 無料/1M · 出力 無料/1M  🆓
-- **登録日**: 2026-10-21
-
-Nemotron 3.5 Embed 8B is a multimodal embedding model from NVIDIA for multilingual retrieval over text and document page images (tables, charts, infographics). Queries are text and documents can be text, an image, or both. It returns 4096-dim vectors that can be truncated, and shares the text embedding space of Nemotron 3 Embed 8B.
 
 #### NVIDIA: Nemotron 3.5 Lightning
 
@@ -7572,7 +7539,7 @@ gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language
 - **Provider**: openai
 - **Context**: 131K (131,072) tok / max出力 131,072 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.0296/1M · 出力 $0.136/1M
+- **Pricing**: 入力 $0.0296/1M · 出力 $0.136/1M · キャッシュ読 $0.0148/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **Knowledge cutoff**: 2024-06-30T23:59:59.000Z
 - **登録日**: 2025-08-05
@@ -7617,7 +7584,7 @@ gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the A
 - **Provider**: openai
 - **Context**: 131K (131,072) tok / max出力 131,072 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.024/1M · 出力 $0.112/1M
+- **Pricing**: 入力 $0.024/1M · 出力 $0.112/1M · キャッシュ読 $0.012/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **Knowledge cutoff**: 2024-06-30T23:59:59.000Z
 - **登録日**: 2025-08-05
@@ -8945,7 +8912,7 @@ Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suite
 - **Provider**: qwen
 - **Context**: 262K (262,144) tok
 - **Modality**: text+image+video->text  (in: text,image,video → out: text)
-- **Pricing**: 入力 $0.16/1M · 出力 $2.00/1M · キャッシュ読 $0.04/1M
+- **Pricing**: 入力 $0.12/1M · 出力 $1.50/1M · キャッシュ読 $0.03/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-08-14
 - **HF**: `Qwen/Qwen3.8-27B`
@@ -9130,22 +9097,7 @@ DaisyRose 27B is an open-weight multimodal reasoning model from RadixArk, traine
 
 It is a 27.8B-parameter dense model that accepts text and image input, returns text, and has a 262K-token context window. Thinking is on by default and can be disabled. It keeps the base model's architecture, tokenizer, and chat template, and is released under the Apache 2.0 license.
 
-### ▎recraft（19）
-
-#### Recraft: Recraft V2
-
-- **ID**: `recraft/recraft-v2`
-- **Provider**: recraft
-- **Context**: 65K (65,536) tok
-- **Modality**: text->image  (in: text → out: image)
-- **Pricing**: Image Output $0.022/image
-- **登録日**: 2026-12-03
-
-Recraft V2 is an earlier-generation, lower-cost image generation model from Recraft. It takes text input and produces raster image output across multiple aspect ratios.
-
-Supports the following `image_config` parameters: `style` (applies an artistic style), `rgb_colors` (sets a color palette), and `background_rgb_color` (sets the background color). See the image generation docs for details: https://openrouter.ai/docs/features/multimodal/image-generation
-
-Note: text-to-image only; input images are not supported.
+### ▎recraft（18）
 
 #### Recraft: Recraft V3
 
@@ -11181,12 +11133,12 @@ This model always redirects to the latest model in the Claude Sonnet family.
 
 - **ID**: `~deepseek/deepseek-flash-latest`
 - **Provider**: ~deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.015/1M · 出力 $0.06/1M · キャッシュ読 $0.0003/1M
+- **Pricing**: 入力 $0.028/1M · 出力 $0.15/1M · キャッシュ読 $0.018/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-09-14
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, reasoning_effort, stop, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, frequency_penalty, presence_penalty, seed, parallel_tool_calls, repetition_penalty, logit_bias, top_k, min_p, strict_tool_schemas, max_completion_tokens
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, frequency_penalty, presence_penalty, stop, seed, max_tokens, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls, reasoning_effort, repetition_penalty, logit_bias, top_k, min_p, strict_tool_schemas, max_completion_tokens
 
 This model always redirects to the latest model in the DeepSeek Flash family.
 
