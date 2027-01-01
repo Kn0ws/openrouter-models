@@ -1,7 +1,7 @@
-# OpenRouter モデルカタログ（全823モデル）
+# OpenRouter モデルカタログ（全819モデル）
 
-- 取得日時: 2026-12-31T06:28:25
-- プロバイダ数: 102 / 無料枠あり: 31
+- 取得日時: 2027-01-01T06:28:05
+- プロバイダ数: 102 / 無料枠あり: 30
 
 ## プロバイダ別サマリ
 
@@ -10,18 +10,18 @@
 | openai | 119 | 0.01 | 40.00 | 1,050,000 |
 | google | 75 | 0.00 | 4.00 | 1,048,576 |
 | qwen | 72 | 0.01 | 4.00 | 1,048,576 |
-| mistralai | 40 | 0.03 | 2.00 | 1,048,576 |
+| mistralai | 38 | 0.03 | 2.00 | 1,048,576 |
 | anthropic | 37 | 0.05 | 15.00 | 1,000,000 |
-| deepseek | 22 | 0.03 | 1.42 | 1,048,576 |
-| z-ai | 21 | 0.00 | 1.95 | 1,048,576 |
+| deepseek | 22 | 0.02 | 1.42 | 1,048,576 |
+| z-ai | 22 | 0.00 | 1.95 | 1,048,576 |
 | recraft | 18 | — | — | 65,536 |
 | cohere | 17 | 0.02 | 2.50 | 256,000 |
 | x-ai | 17 | 1.00 | 2.00 | 2,000,000 |
 | elevenlabs | 16 | — | — | 0 |
 | meta | 16 | 0.07 | 4.00 | 1,048,576 |
-| microsoft | 16 | 0.04 | 5.00 | 32,768 |
 | nvidia | 14 | 0.00 | 0.25 | 1,048,576 |
 | perplexity | 13 | 0.00 | 3.00 | 262,144 |
+| microsoft | 13 | 0.04 | 5.00 | 32,768 |
 | minimax | 13 | 0.09 | 2.30 | 1,048,576 |
 | black-forest-labs | 11 | — | — | 67,344 |
 | amazon | 11 | 0.02 | 1.60 | 1,048,576 |
@@ -46,7 +46,7 @@
 | upstage | 5 | 0.03 | 0.15 | 524,288 |
 | baseten | 5 | 0.01 | 0.10 | 135,168 |
 | ~openai | 5 | 0.10 | 8.00 | 1,050,000 |
-| ~z-ai | 5 | 0.00 | 1.80 | 1,048,576 |
+| ~z-ai | 5 | 0.00 | 1.40 | 1,048,576 |
 | sentence-transformers | 5 | 0.01 | 0.01 | 512 |
 | ~perplexity | 4 | 0.00 | 0.02 | 262,144 |
 | stepfun | 4 | 0.20 | 1.00 | 1,048,576 |
@@ -55,10 +55,10 @@
 | xiaomi | 4 | 0.07 | 4.35 | 1,048,576 |
 | respan | 4 | 0.00 | 0.02 | 131,072 |
 | krea | 4 | — | — | 65,536 |
-| ~deepseek | 4 | 0.03 | 0.77 | 1,048,576 |
+| ~deepseek | 4 | 0.02 | 0.58 | 1,048,576 |
 | sakana | 4 | 1.90 | 5.00 | 1,000,000 |
 | ~anthropic | 4 | 0.10 | 8.00 | 1,000,000 |
-| typesafe | 3 | 0.02 | 0.04 | 262,144 |
+| typesafe | 3 | 0.04 | 0.04 | 262,144 |
 | ~moonshotai | 3 | 0.19 | 2.70 | 1,048,576 |
 | deepgram | 3 | — | — | 0 |
 | intfloat | 3 | 0.01 | 0.01 | 512 |
@@ -98,7 +98,7 @@
 | reflection | 1 | 0.12 | 0.12 | 1,048,576 |
 | jaredpalmer | 1 | 0.04 | 0.04 | 8,192 |
 | fireworks | 1 | 3.00 | 3.00 | 1,048,576 |
-| ~typesafe | 1 | 0.02 | 0.02 | 262,144 |
+| ~typesafe | 1 | 0.04 | 0.04 | 262,144 |
 | ibm-granite | 1 | 0.06 | 0.06 | 131,072 |
 | ~x-ai | 1 | 2.00 | 2.00 | 500,000 |
 | sesame | 1 | — | — | 4,096 |
@@ -281,11 +281,11 @@ Wan 3.0 Prime is a fast-mode variant of [Wan 3.0](https://openrouter.ai/alibaba/
 - **Provider**: amazon
 - **Context**: 1.04858M (1,048,576) tok / max出力 131,072 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.9/1M · 出力 $2.10/1M · キャッシュ読 $0.03/1M
+- **Pricing**: 入力 $0.6/1M · 出力 $2.40/1M · キャッシュ読 $0.03/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-12-01
 - **HF**: `Amazon-FMR/Ergo`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, seed, top_k, min_p, logit_bias, response_format, structured_outputs, tools, tool_choice, repetition_penalty, parallel_tool_calls
+- **対応パラメータ**: reasoning, include_reasoning, frequency_penalty, logit_bias, max_tokens, min_p, presence_penalty, repetition_penalty, seed, stop, temperature, top_k, top_p, structured_outputs, tools, tool_choice, response_format, parallel_tool_calls
 
 Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights are open, so you can download, self-host and fine-tune it.
 
@@ -295,7 +295,7 @@ Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent
 - **Provider**: amazon
 - **Context**: 1.04858M (1,048,576) tok / max出力 131,072 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.5/1M · 出力 $1.50/1M · キャッシュ読 $0.015/1M
+- **Pricing**: 入力 $0.409/1M · 出力 $1.23/1M · キャッシュ読 $0.015/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-12-01
 - **HF**: `Amazon-FMR/Ergo`
@@ -1164,7 +1164,7 @@ Mammoth 1 is a 27B decision model from Base Labs, Baseten's research team, built
 - **Provider**: black-forest-labs
 - **Context**: 46K (46,864) tok
 - **Modality**: text+image->image  (in: text,image → out: image)
-- **Pricing**: Image Output $0.01125〜$0.21/image
+- **Pricing**: Image Output $0.015〜$0.28/image
 - **Capabilities**: Seed固定
 - **登録日**: 2026-12-03
 - **対応パラメータ**: seed
@@ -2133,13 +2133,13 @@ Built on the same architecture as DeepSeek V4 Flash, it introduces a hybrid atte
 
 - **ID**: `deepseek/deepseek-v4-pro-0813`
 - **Provider**: deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.77/1M · 出力 $4.30/1M · キャッシュ読 $0.274/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
+- **Pricing**: 入力 $0.5795/1M · 出力 $1.74/1M · キャッシュ読 $0.0184/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
 - **登録日**: 2026-08-12
 - **HF**: `deepseek-ai/DeepSeek-V4-Pro-0813`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, min_p, frequency_penalty, presence_penalty, repetition_penalty, stop, seed, max_tokens, logit_bias, response_format, structured_outputs, tools, logprobs, top_logprobs, tool_choice, parallel_tool_calls
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, stop, response_format, structured_outputs, tools, tool_choice
 
 DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.
 
@@ -2205,13 +2205,13 @@ DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash
 
 - **ID**: `deepseek/deepseek-v4.1-flash-1214`
 - **Provider**: deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.028/1M · 出力 $0.15/1M · キャッシュ読 $0.018/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
+- **Pricing**: 入力 $0.0225/1M · 出力 $0.09/1M · キャッシュ読 $0.0004/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs
 - **登録日**: 2026-12-14
 - **HF**: `deepseek-ai/DeepSeek-V4.1-Flash-1214`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, frequency_penalty, presence_penalty, stop, seed, max_tokens, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, reasoning_effort, stop, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
 
 DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks in fewer rounds. DeepSeek reports shorter completion times than [Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) on multi-step coding and terminal tasks at similar output lengths.
 
@@ -3463,7 +3463,7 @@ Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from G
 - **Provider**: google
 - **Context**: 262K (262,144) tok / max出力 16,384 tok
 - **Modality**: text+image+video->text  (in: text,image,video → out: text)
-- **Pricing**: 入力 $0.076/1M · 出力 $0.127/1M · キャッシュ読 $0.038/1M
+- **Pricing**: 入力 $0.079/1M · 出力 $0.132/1M · キャッシュ読 $0.039/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-04-02
 - **HF**: `google/gemma-4-31B-it`
@@ -4067,13 +4067,13 @@ Mi:dm K 3.0 Pro is a Mixture-of-Experts reasoning model from KT, with 120B total
 
 ### ▎langchain（1）
 
-#### LangChain: raven-1 (free)
+#### LangChain: raven-1
 
-- **ID**: `langchain/raven-1:free`
+- **ID**: `langchain/raven-1`
 - **Provider**: langchain
 - **Context**: 5M (5,000,000) tok
 - **Modality**: text->decisions  (in: text → out: decisions)
-- **Pricing**: 入力 無料/1M · 出力 無料/1M  🆓
+- **Pricing**: 入力 $0.0019/1M · 出力 無料/1M · Request $0.00075/request
 - **登録日**: 2026-12-16
 
 raven-1 is LangChain's trajectory model. It takes an agent trajectory (the messages, tool calls, and tool results from an agent run) and returns scores and labels for it rather than generated text.
@@ -4531,7 +4531,7 @@ Llama Guard 4 is a Llama 4 Scout-derived multimodal pretrained model, fine-tuned
 
 Llama Guard 4 was aligned to safeguard against the standardized MLCommons hazards taxonomy and designed to support multimodal Llama 4 capabilities. Specifically, it combines features from previous Llama Guard models, providing content moderation …
 
-### ▎microsoft（16）
+### ▎microsoft（13）
 
 #### Microsoft: Azure LLM Speech
 
@@ -4630,28 +4630,6 @@ MAI-Transcribe 2.5 is a multilingual speech-to-text model from Microsoft AI and 
 
 On OpenRouter, set `response_format` to `"verbose_json"` for segment timestamps, and add `timestamp_granularities: ["word"]` for word-level timestamps. Set …
 
-#### Microsoft AI: MAI-Voice-2
-
-- **ID**: `microsoft/mai-voice-2`
-- **Provider**: microsoft
-- **Context**: — tok
-- **Modality**: text->speech  (in: text → out: speech)
-- **Pricing**: Characters $22/M characters
-- **登録日**: 2026-06-02
-
-MAI-Voice-2 is an expressive text-to-speech model from Microsoft AI. It is suited for conversational assistants, media narration, accessibility, education, and other long-form voice applications. It supports 15 languages across 18 locales, fine-grained control of tone and delivery, multi-speaker generation, and voice prompting from short audio clips without fine-tuning. The model prioritizes naturalness and expressivity over latency-critical generation.
-
-#### Microsoft AI: MAI-Voice-2-Flash
-
-- **ID**: `microsoft/mai-voice-2-flash`
-- **Provider**: microsoft
-- **Context**: — tok
-- **Modality**: text->speech  (in: text → out: speech)
-- **Pricing**: Characters $15/M characters
-- **登録日**: 2026-07-23
-
-MAI-Voice-2-Flash is a low-latency text-to-speech model from Microsoft AI for voice agents, assistants, call centers, accessibility, narration, and other interactive applications. It generates expressive 24 kHz mono speech across 15 languages and 18 locales, with fine-grained control over tone and delivery. Voice prompting and cloning require Microsoft AI-approved access and appropriate speaker consent.
-
 #### Microsoft AI: MAI-Voice-2.1
 
 - **ID**: `microsoft/mai-voice-2.1`
@@ -4701,25 +4679,6 @@ Learn more in Microsoft's announcement: …
 - **登録日**: 2026-11-17
 
 Microsoft-Decision-1.1 is a model from Microsoft built for fast decision-making, and the successor to Microsoft-Decision-1. Instead of generating text, it reads the provided content and returns a calibrated probability for each fixed answer option, so the response carries its own confidence and can determine when an application acts, defers, or asks for review. It is suited to classification, routing, prioritization, verification, workflow control, agent guardrails, and AI judging. It is not intended for open-ended generation, conversation, translation, or summarization.
-
-#### Microsoft: Phi 4
-
-- **ID**: `microsoft/phi-4`
-- **Provider**: microsoft
-- **Context**: 16K (16,384) tok / max出力 16,384 tok
-- **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.07/1M · 出力 $0.14/1M
-- **Capabilities**: Structured outputs(JSONスキーマ), JSON mode, Seed固定
-- **Knowledge cutoff**: 2024-06-30T23:59:59.000Z
-- **登録日**: 2025-01-10
-- **HF**: `microsoft/phi-4`
-- **対応パラメータ**: max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, repetition_penalty, top_k, seed, min_p, logit_bias, structured_outputs, response_format
-
-[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. 
-
-At 14 billion parameters, it was trained on a mix of high-quality synthetic datasets, data from curated websites, and academic materials. It has undergone careful improvement to follow instructions accurately and maintain strong safety standards. It works best with English language inputs.
-
-For more information, please see [Phi-4 Technical Report](https://arxiv.org/pdf/2412.08905)
 
 #### Microsoft: Realtime Flash 1 (preview)
 
@@ -4911,39 +4870,7 @@ MiniMax Speech 2.8 HD is a text-to-speech model from MiniMax. It is suited for a
 
 MiniMax Speech 2.8 Turbo is a text-to-speech model from MiniMax. It is suited for applications that generate spoken audio from text and accepts arbitrary MiniMax voice IDs.
 
-### ▎mistralai（40）
-
-#### Mistral: Codestral 2508
-
-- **ID**: `mistralai/codestral-2508`
-- **Provider**: mistralai
-- **Context**: 256K (256,000) tok / max出力 256,000 tok
-- **Modality**: text+file->text  (in: text,file → out: text)
-- **Pricing**: 入力 $0.3/1M · 出力 $0.9/1M · キャッシュ読 $0.03/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Seed固定
-- **Knowledge cutoff**: 2025-03-31T23:59:59.000Z
-- **登録日**: 2025-08-01
-- **対応パラメータ**: structured_outputs, response_format, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, seed, tools, tool_choice, prediction
-
-Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.
-
-[Blog Post](https://mistral.ai/news/codestral-25-08)
-
-#### Mistral: Codestral 2508 (batch)
-
-- **ID**: `mistralai/codestral-2508:batch`
-- **Provider**: mistralai
-- **Context**: 256K (256,000) tok / max出力 256,000 tok
-- **Modality**: text+file->text  (in: text,file → out: text)
-- **Pricing**: 入力 $0.15/1M · 出力 $0.45/1M · キャッシュ読 $0.015/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Seed固定
-- **Knowledge cutoff**: 2025-03-31T23:59:59.000Z
-- **登録日**: 2025-08-01
-- **対応パラメータ**: structured_outputs, response_format, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, seed, tools, tool_choice, prediction
-
-Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.
-
-[Blog Post](https://mistral.ai/news/codestral-25-08)
+### ▎mistralai（38）
 
 #### Mistral: Codestral Embed 2505
 
@@ -5128,11 +5055,11 @@ Mistral Medium 3.5 is a dense 128B instruction-following model from Mistral AI. 
 - **Context**: 131K (131,072) tok / max出力 128,000 tok
 - **Modality**: text->text  (in: text → out: text)
 - **Pricing**: 入力 $0.028/1M · 出力 $0.03/1M · キャッシュ読 $0.019/1M
-- **Capabilities**: Function calling, Tool choice, logprobs, Seed固定
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, logprobs, Seed固定
 - **Knowledge cutoff**: 2024-04-30T00:00:00.000Z
 - **登録日**: 2024-07-19
 - **HF**: `mistralai/Mistral-Nemo-Instruct-2407`
-- **対応パラメータ**: max_tokens, temperature, seed, stop, min_p, top_k, top_p, presence_penalty, frequency_penalty, repetition_penalty, logprobs, top_logprobs, tools, tool_choice, parallel_tool_calls
+- **対応パラメータ**: max_tokens, temperature, seed, stop, min_p, top_k, top_p, presence_penalty, frequency_penalty, repetition_penalty, logprobs, top_logprobs, tools, tool_choice, parallel_tool_calls, response_format, structured_outputs
 
 A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA.
 
@@ -5663,12 +5590,12 @@ Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model a
 
 - **ID**: `moonshotai/kimi-k3.2-flash`
 - **Provider**: moonshotai
-- **Context**: 1.04858M (1,048,576) tok / max出力 943,718 tok
+- **Context**: 1.04858M (1,048,576) tok
 - **Modality**: text+image+video->text  (in: text,image,video → out: text)
 - **Pricing**: 入力 $0.3/1M · 出力 $1.20/1M · キャッシュ読 $0.006/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs
 - **登録日**: 2026-12-25
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, stop, temperature, top_p, response_format, structured_outputs, tools, tool_choice, parallel_tool_calls
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, top_k, repetition_penalty, logit_bias, logprobs, top_logprobs, response_format, structured_outputs, tools, tool_choice, parallel_tool_calls
 
 Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work such as coding assistance, research, browser automation and other agentic workflows, and it reads images and video natively alongside text.
 
@@ -10370,7 +10297,7 @@ Learn more in TypeSafe's docs: https://docs.typesafe.ai/models
 - **Provider**: typesafe
 - **Context**: 262K (262,144) tok
 - **Modality**: text+image->decisions  (in: text,image → out: decisions)
-- **Pricing**: 入力 $0.021/1M · 出力 無料/1M
+- **Pricing**: 入力 $0.042/1M · 出力 無料/1M
 - **登録日**: 2026-12-16
 
 Jev 1.16 is a System One decision model from TypeSafe. It answers multiple questions about the same input in parallel, returning probabilities, choices, scores, or bounding boxes. Applications can use it to route requests, classify documents, or locate objects in images.
@@ -10760,7 +10687,7 @@ MiMo-V2.6-Pro is the flagship foundation model developed by Xiaomi. Built at a s
 
 MiMo-V2.6-Pro-UltraSpeed is the fast speed edition of Xiaomi's flagship foundation model, MiMo-V2.6-Pro. Built from the same 1T MiMo-V2.6-Pro checkpoint, it matches the original model in quality while delivering roughly 10x the output speed. The model features a 1M-token context window and native multimodal capabilities. Optimized for agentic workflows, it delivers top-tier performance across coding, visual, general, and research scenarios, excelling at complex, long-horizon tasks with robust generalization across a diverse range of agent harnesses.
 
-### ▎z-ai（21）
+### ▎z-ai（22）
 
 #### Z.ai: GLM 4.5 Air
 
@@ -11060,6 +10987,20 @@ Reasoning is always on and cannot be disabled. Reasoning efforts `low`, `high`, 
 
 GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.
 
+#### Z.ai: GLM 5.4 (TEE)
+
+- **ID**: `z-ai/glm-5.4:tee`
+- **Provider**: z-ai
+- **Context**: 262K (262,144) tok / max出力 131,072 tok
+- **Modality**: text+image+video->text  (in: text,image,video → out: text)
+- **Pricing**: 入力 $1.40/1M · 出力 $4.40/1M · キャッシュ読 $0.26/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
+- **登録日**: 2026-12-02
+- **HF**: `zai-org/GLM-5.4`
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, seed, top_k, repetition_penalty, tools, tool_choice, parallel_tool_calls, response_format, structured_outputs, logprobs, top_logprobs
+
+GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.
+
 #### Z.ai: GLM 5V Turbo
 
 - **ID**: `z-ai/glm-5v-turbo`
@@ -11133,12 +11074,12 @@ This model always redirects to the latest model in the Claude Sonnet family.
 
 - **ID**: `~deepseek/deepseek-flash-latest`
 - **Provider**: ~deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.028/1M · 出力 $0.15/1M · キャッシュ読 $0.018/1M
+- **Pricing**: 入力 $0.0225/1M · 出力 $0.09/1M · キャッシュ読 $0.0004/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-09-14
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, frequency_penalty, presence_penalty, stop, seed, max_tokens, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls, reasoning_effort, repetition_penalty, logit_bias, top_k, min_p, strict_tool_schemas, max_completion_tokens
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, reasoning_effort, stop, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, frequency_penalty, presence_penalty, seed, parallel_tool_calls, repetition_penalty, logit_bias, top_k, strict_tool_schemas, min_p, max_completion_tokens
 
 This model always redirects to the latest model in the DeepSeek Flash family.
 
@@ -11159,12 +11100,12 @@ This model always redirects to the latest model in the DeepSeek Flash family.
 
 - **ID**: `~deepseek/deepseek-pro-latest`
 - **Provider**: ~deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.77/1M · 出力 $4.30/1M · キャッシュ読 $0.274/1M
+- **Pricing**: 入力 $0.5795/1M · 出力 $1.74/1M · キャッシュ読 $0.0184/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-09-14
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, min_p, frequency_penalty, presence_penalty, repetition_penalty, stop, seed, max_tokens, logit_bias, response_format, structured_outputs, tools, logprobs, top_logprobs, tool_choice, parallel_tool_calls
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, stop, response_format, structured_outputs, tools, tool_choice, frequency_penalty, presence_penalty, logprobs, top_logprobs, top_k, min_p, repetition_penalty, seed, logit_bias, parallel_tool_calls
 
 This model always redirects to the latest model in the DeepSeek Pro family.
 
@@ -11462,7 +11403,7 @@ This model always redirects to the latest model in the Flint family.
 - **Provider**: ~typesafe
 - **Context**: 262K (262,144) tok
 - **Modality**: text+image->decisions  (in: text,image → out: decisions)
-- **Pricing**: 入力 $0.021/1M · 出力 無料/1M
+- **Pricing**: 入力 $0.042/1M · 出力 無料/1M
 - **登録日**: 2026-09-18
 
 This model always redirects to the latest model in the Jev family.
@@ -11540,11 +11481,11 @@ This model always redirects to the latest GLM model from Z.ai.
 
 - **ID**: `~z-ai/glm-latest:tee`
 - **Provider**: ~z-ai
-- **Context**: 1.04858M (1,048,576) tok
-- **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $1.80/1M · 出力 $5.75/1M · キャッシュ読 $0.45/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs
+- **Context**: 262K (262,144) tok / max出力 131,072 tok
+- **Modality**: text+image+video->text  (in: text,image,video → out: text)
+- **Pricing**: 入力 $1.40/1M · 出力 $4.40/1M · キャッシュ読 $0.26/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-08-19
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, stop, frequency_penalty, presence_penalty, seed, top_k, repetition_penalty, tools, tool_choice, parallel_tool_calls, response_format, structured_outputs, logprobs, top_logprobs
 
 This model always redirects to the latest GLM model from Z.ai.
