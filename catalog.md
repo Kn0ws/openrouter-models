@@ -1,7 +1,7 @@
-# OpenRouter モデルカタログ（全819モデル）
+# OpenRouter モデルカタログ（全821モデル）
 
-- 取得日時: 2027-01-01T06:28:05
-- プロバイダ数: 102 / 無料枠あり: 30
+- 取得日時: 2027-01-02T06:24:22
+- プロバイダ数: 103 / 無料枠あり: 30
 
 ## プロバイダ別サマリ
 
@@ -12,7 +12,7 @@
 | qwen | 72 | 0.01 | 4.00 | 1,048,576 |
 | mistralai | 38 | 0.03 | 2.00 | 1,048,576 |
 | anthropic | 37 | 0.05 | 15.00 | 1,000,000 |
-| deepseek | 22 | 0.02 | 1.42 | 1,048,576 |
+| deepseek | 22 | 0.03 | 1.42 | 1,048,576 |
 | z-ai | 22 | 0.00 | 1.95 | 1,048,576 |
 | recraft | 18 | — | — | 65,536 |
 | cohere | 17 | 0.02 | 2.50 | 256,000 |
@@ -38,12 +38,12 @@
 | sourceful | 6 | — | — | 32,768 |
 | ~google | 6 | 0.10 | 4.00 | 1,048,576 |
 | alibaba | 6 | — | — | 0 |
+| upstage | 6 | 0.03 | 0.15 | 524,288 |
 | thinkingmachines | 6 | 0.02 | 1.20 | 1,048,576 |
 | aion-labs | 6 | 0.70 | 3.00 | 262,144 |
 | scaledown | 5 | 0.00 | 0.04 | 1,000,000 |
 | cloudflare | 5 | 0.04 | 0.24 | 65,537 |
 | morph | 5 | 0.04 | 0.90 | 262,144 |
-| upstage | 5 | 0.03 | 0.15 | 524,288 |
 | baseten | 5 | 0.01 | 0.10 | 135,168 |
 | ~openai | 5 | 0.10 | 8.00 | 1,050,000 |
 | ~z-ai | 5 | 0.00 | 1.40 | 1,048,576 |
@@ -55,7 +55,7 @@
 | xiaomi | 4 | 0.07 | 4.35 | 1,048,576 |
 | respan | 4 | 0.00 | 0.02 | 131,072 |
 | krea | 4 | — | — | 65,536 |
-| ~deepseek | 4 | 0.02 | 0.58 | 1,048,576 |
+| ~deepseek | 4 | 0.03 | 0.58 | 1,048,576 |
 | sakana | 4 | 1.90 | 5.00 | 1,000,000 |
 | ~anthropic | 4 | 0.10 | 8.00 | 1,000,000 |
 | typesafe | 3 | 0.04 | 0.04 | 262,144 |
@@ -78,6 +78,7 @@
 | rekaai | 2 | 0.10 | 0.10 | 65,536 |
 | relace | 2 | 0.85 | 1.00 | 256,000 |
 | thenlper | 2 | 0.01 | 0.01 | 512 |
+| river | 1 | 0.50 | 0.50 | 1,048,576 |
 | nex-agi | 1 | 0.60 | 0.60 | 262,144 |
 | levanto | 1 | 0.10 | 0.10 | 32,768 |
 | langchain | 1 | 0.00 | 0.00 | 5,000,000 |
@@ -281,11 +282,11 @@ Wan 3.0 Prime is a fast-mode variant of [Wan 3.0](https://openrouter.ai/alibaba/
 - **Provider**: amazon
 - **Context**: 1.04858M (1,048,576) tok / max出力 131,072 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.6/1M · 出力 $2.40/1M · キャッシュ読 $0.03/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
+- **Pricing**: 入力 $0.818/1M · 出力 $2.45/1M · キャッシュ読 $0.03/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-12-01
 - **HF**: `Amazon-FMR/Ergo`
-- **対応パラメータ**: reasoning, include_reasoning, frequency_penalty, logit_bias, max_tokens, min_p, presence_penalty, repetition_penalty, seed, stop, temperature, top_k, top_p, structured_outputs, tools, tool_choice, response_format, parallel_tool_calls
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, stop, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, top_p, top_k, min_p, frequency_penalty, presence_penalty, repetition_penalty, seed, logit_bias, parallel_tool_calls
 
 Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights are open, so you can download, self-host and fine-tune it.
 
@@ -2119,11 +2120,11 @@ It is suited for document and chart understanding, visual question answering, an
 - **Provider**: deepseek
 - **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
 - **Modality**: text->text  (in: text → out: text)
-- **Pricing**: 入力 $0.9/1M · 出力 $1.70/1M · キャッシュ読 $0.08/1M
-- **Capabilities**: Function calling, Tool choice, JSON mode, Reasoning(思考), Reasoning出力
+- **Pricing**: 入力 $0.845/1M · 出力 $1.69/1M · キャッシュ読 $0.07/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
 - **登録日**: 2026-04-24
 - **HF**: `deepseek-ai/DeepSeek-V4-Pro`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, top_k, frequency_penalty, max_tokens, tools, tool_choice, response_format
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, stop, response_format, structured_outputs, tools, tool_choice
 
 DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.
 
@@ -2205,13 +2206,13 @@ DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash
 
 - **ID**: `deepseek/deepseek-v4.1-flash-1214`
 - **Provider**: deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.0225/1M · 出力 $0.09/1M · キャッシュ読 $0.0004/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs
+- **Pricing**: 入力 $0.03/1M · 出力 $0.19/1M · キャッシュ読 $0.01/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-12-14
 - **HF**: `deepseek-ai/DeepSeek-V4.1-Flash-1214`
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, reasoning_effort, stop, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, frequency_penalty, presence_penalty, stop, seed, max_tokens, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls
 
 DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks in fewer rounds. DeepSeek reports shorter completion times than [Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) on multi-step coding and terminal tasks at similar output lengths.
 
@@ -2882,7 +2883,7 @@ Gemini 3.5 Transcribe is a speech-to-text model from Google. It is suited for sy
 - **Provider**: google
 - **Context**: 1.04858M (1,048,576) tok / max出力 65,536 tok
 - **Modality**: text+image+file+audio+video->text  (in: text,image,file,audio,video → out: text)
-- **Pricing**: 入力 $0.75/1M · 出力 $3.75/1M · キャッシュ読 $0.075/1M · キャッシュ書 $0.0417/1M · 推論 $3.75/1M · 画像 $7.5e-07/枚 · 音声 $0.75/1M · Web検索 $0.014 · Web Search $14/1K calls
+- **Pricing**: 入力 $1.50/1M · 出力 $7.50/1M · キャッシュ読 $0.15/1M · キャッシュ書 $0.0833/1M · 推論 $7.50/1M · 画像 $1.5e-06/枚 · 音声 $1.50/1M · Web検索 $0.014 · Web Search $14/1K calls
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-07-21
 - **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, seed, response_format, structured_outputs, tool_choice, tools
@@ -2895,7 +2896,7 @@ Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic work
 - **Provider**: google
 - **Context**: 1.04858M (1,048,576) tok / max出力 65,536 tok
 - **Modality**: text+image+file+audio+video->text  (in: text,image,file,audio,video → out: text)
-- **Pricing**: 入力 $0.375/1M · 出力 $1.88/1M · キャッシュ読 $0.0375/1M · キャッシュ書 $0.0417/1M · 推論 $1.88/1M · 画像 $3.75e-07/枚 · 音声 $0.375/1M · Web検索 $0.014 · Web Search $14/1K calls
+- **Pricing**: 入力 $0.75/1M · 出力 $3.75/1M · キャッシュ読 $0.075/1M · キャッシュ書 $0.0833/1M · 推論 $3.75/1M · 画像 $7.5e-07/枚 · 音声 $0.75/1M · Web検索 $0.014 · Web Search $14/1K calls
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-07-21
 - **対応パラメータ**: reasoning, include_reasoning, max_tokens, seed, response_format, stop, structured_outputs, tools, tool_choice
@@ -2908,7 +2909,7 @@ Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic work
 - **Provider**: google
 - **Context**: 1.04858M (1,048,576) tok / max出力 65,536 tok
 - **Modality**: text+image+file+audio+video->text  (in: text,image,file,audio,video → out: text)
-- **Pricing**: 入力 $0.75/1M · 出力 $3.75/1M · キャッシュ読 $0.075/1M · キャッシュ書 $0.0417/1M · 推論 $3.75/1M · 画像 $7.5e-07/枚 · 音声 $0.75/1M · Web検索 $0.014 · Web Search $14/1K calls
+- **Pricing**: 入力 $1.50/1M · 出力 $7.50/1M · キャッシュ読 $0.15/1M · キャッシュ書 $0.0833/1M · 推論 $7.50/1M · 画像 $1.5e-06/枚 · 音声 $1.50/1M · Web検索 $0.014 · Web Search $14/1K calls
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-08-13
 - **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, seed, response_format, structured_outputs, tool_choice, tools
@@ -2921,7 +2922,7 @@ Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, c
 - **Provider**: google
 - **Context**: 1.04858M (1,048,576) tok / max出力 65,536 tok
 - **Modality**: text+image+file+audio+video->text  (in: text,image,file,audio,video → out: text)
-- **Pricing**: 入力 $0.375/1M · 出力 $1.88/1M · キャッシュ読 $0.0375/1M · キャッシュ書 $0.0417/1M · 推論 $1.88/1M · 画像 $3.75e-07/枚 · 音声 $0.375/1M · Web検索 $0.014 · Web Search $14/1K calls
+- **Pricing**: 入力 $0.75/1M · 出力 $3.75/1M · キャッシュ読 $0.075/1M · キャッシュ書 $0.0833/1M · 推論 $3.75/1M · 画像 $7.5e-07/枚 · 音声 $0.75/1M · Web検索 $0.014 · Web Search $14/1K calls
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-08-13
 - **対応パラメータ**: reasoning, include_reasoning, max_tokens, seed, response_format, stop, structured_outputs, tools, tool_choice
@@ -2934,7 +2935,7 @@ Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, c
 - **Provider**: google
 - **Context**: 1.04858M (1,048,576) tok / max出力 65,536 tok
 - **Modality**: text+image+file+audio+video->text  (in: text,image,file,audio,video → out: text)
-- **Pricing**: 入力 $0.75/1M · 出力 $3.75/1M · キャッシュ読 $0.075/1M · キャッシュ書 $0.0417/1M · 推論 $3.75/1M · 画像 $7.5e-07/枚 · 音声 $0.75/1M · Web検索 $0.014 · Web Search $14/1K calls
+- **Pricing**: 入力 $1.50/1M · 出力 $7.50/1M · キャッシュ読 $0.15/1M · キャッシュ書 $0.0833/1M · 推論 $7.50/1M · 画像 $1.5e-06/枚 · 音声 $1.50/1M · Web検索 $0.014 · Web Search $14/1K calls
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-09-02
 - **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, top_p, seed, response_format, structured_outputs, tool_choice, tools
@@ -2947,7 +2948,7 @@ Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains
 - **Provider**: google
 - **Context**: 32K (32,768) tok / max出力 16,384 tok
 - **Modality**: text->speech  (in: text → out: speech)
-- **Pricing**: 入力 $0.5/1M · 出力 $6.00/1M
+- **Pricing**: 入力 $1.00/1M · 出力 $12.00/1M
 - **登録日**: 2026-09-23
 
 Gemini 3.8 Flash Lite TTS is a text-to-speech model from Google and the fast, high-throughput member of the 3.8 TTS family alongside [Gemini 3.8 Flash TTS](https://openrouter.ai/google/gemini-3.8-flash-tts). It is suited for conversational voice-agent pipelines, high-volume read-aloud, and voice replication workloads where latency and cost matter more than maximum expressiveness.
@@ -2960,7 +2961,7 @@ It accepts the same speech configuration as [Gemini 3.1 Flash TTS Preview](https
 - **Provider**: google
 - **Context**: 32K (32,768) tok / max出力 16,384 tok
 - **Modality**: text->speech  (in: text → out: speech)
-- **Pricing**: 入力 $0.25/1M · 出力 $3.00/1M
+- **Pricing**: 入力 $0.5/1M · 出力 $6.00/1M
 - **登録日**: 2026-09-23
 
 Gemini 3.8 Flash Lite TTS is a text-to-speech model from Google and the fast, high-throughput member of the 3.8 TTS family alongside [Gemini 3.8 Flash TTS](https://openrouter.ai/google/gemini-3.8-flash-tts). It is suited for conversational voice-agent pipelines, high-volume read-aloud, and voice replication workloads where latency and cost matter more than maximum expressiveness.
@@ -2973,7 +2974,7 @@ It accepts the same speech configuration as [Gemini 3.1 Flash TTS Preview](https
 - **Provider**: google
 - **Context**: 32K (32,768) tok / max出力 16,384 tok
 - **Modality**: text->speech  (in: text → out: speech)
-- **Pricing**: 入力 $0.5/1M · 出力 $9.00/1M
+- **Pricing**: 入力 $1.00/1M · 出力 $18.00/1M
 - **登録日**: 2026-09-23
 
 Gemini 3.8 Flash TTS is a text-to-speech model from Google and the successor to [Gemini 3.1 Flash TTS Preview](https://openrouter.ai/google/gemini-3.1-flash-tts-preview). It is the creative tier of the 3.8 TTS family, suited for narration, character work, and multi-speaker dialogue where voice fidelity, acting nuance, and regional dialect coverage matter more than latency.
@@ -2986,7 +2987,7 @@ It accepts the same speech configuration as its predecessor, including the 30 pr
 - **Provider**: google
 - **Context**: 32K (32,768) tok / max出力 16,384 tok
 - **Modality**: text->speech  (in: text → out: speech)
-- **Pricing**: 入力 $0.25/1M · 出力 $4.50/1M
+- **Pricing**: 入力 $0.5/1M · 出力 $9.00/1M
 - **登録日**: 2026-09-23
 
 Gemini 3.8 Flash TTS is a text-to-speech model from Google and the successor to [Gemini 3.1 Flash TTS Preview](https://openrouter.ai/google/gemini-3.1-flash-tts-preview). It is the creative tier of the 3.8 TTS family, suited for narration, character work, and multi-speaker dialogue where voice fidelity, acting nuance, and regional dialect coverage matter more than latency.
@@ -2999,7 +3000,7 @@ It accepts the same speech configuration as its predecessor, including the 30 pr
 - **Provider**: google
 - **Context**: 1.04858M (1,048,576) tok / max出力 65,536 tok
 - **Modality**: text+image+file+audio+video->text  (in: text,image,file,audio,video → out: text)
-- **Pricing**: 入力 $0.375/1M · 出力 $1.88/1M · キャッシュ読 $0.0375/1M · キャッシュ書 $0.0417/1M · 推論 $1.88/1M · 画像 $3.75e-07/枚 · 音声 $0.375/1M · Web検索 $0.014 · Web Search $14/1K calls
+- **Pricing**: 入力 $0.75/1M · 出力 $3.75/1M · キャッシュ読 $0.075/1M · キャッシュ書 $0.0833/1M · 推論 $3.75/1M · 画像 $7.5e-07/枚 · 音声 $0.75/1M · Web検索 $0.014 · Web Search $14/1K calls
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-09-02
 - **対応パラメータ**: reasoning, include_reasoning, max_tokens, seed, response_format, stop, structured_outputs, tools, tool_choice
@@ -3463,7 +3464,7 @@ Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from G
 - **Provider**: google
 - **Context**: 262K (262,144) tok / max出力 16,384 tok
 - **Modality**: text+image+video->text  (in: text,image,video → out: text)
-- **Pricing**: 入力 $0.079/1M · 出力 $0.132/1M · キャッシュ読 $0.039/1M
+- **Pricing**: 入力 $0.059/1M · 出力 $0.098/1M · キャッシュ読 $0.029/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-04-02
 - **HF**: `google/gemma-4-31B-it`
@@ -4073,7 +4074,7 @@ Mi:dm K 3.0 Pro is a Mixture-of-Experts reasoning model from KT, with 120B total
 - **Provider**: langchain
 - **Context**: 5M (5,000,000) tok
 - **Modality**: text->decisions  (in: text → out: decisions)
-- **Pricing**: 入力 $0.0019/1M · 出力 無料/1M · Request $0.00075/request
+- **Pricing**: 入力 $0.0019/1M · 出力 無料/1M · Request $0.0005625/request
 - **登録日**: 2026-12-16
 
 raven-1 is LangChain's trajectory model. It takes an agent trajectory (the messages, tool calls, and tool results from an agent run) and returns scores and labels for it rather than generated text.
@@ -4807,13 +4808,13 @@ Trained as a native multimodal model on interleaved data and tuned for multi-tur
 
 - **ID**: `minimax/minimax-m3.1-flash`
 - **Provider**: minimax
-- **Context**: 1.04858M (1,048,576) tok / max出力 524,288 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
 - **Modality**: text+image+video->text  (in: text,image,video → out: text)
-- **Pricing**: 入力 $0.09/1M · 出力 $0.38/1M · キャッシュ読 $0.009/1M
-- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
+- **Pricing**: 入力 $0.09/1M · 出力 $0.45/1M · キャッシュ読 $0.0075/1M
+- **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
 - **登録日**: 2026-10-19
 - **HF**: `MiniMaxAI/MiniMax-M3.1-Flash`
-- **対応パラメータ**: reasoning, include_reasoning, frequency_penalty, logit_bias, max_tokens, min_p, presence_penalty, repetition_penalty, seed, stop, temperature, top_k, top_p, response_format, tools, tool_choice, structured_outputs, parallel_tool_calls
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, temperature, presence_penalty, repetition_penalty, frequency_penalty, stop, top_p, structured_outputs, tools, tool_choice, response_format, parallel_tool_calls
 
 MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex, multi-step co-work automation, understanding real codebases, fixing bugs, and building features, and visual understanding and creation, including frontend and presentation creation. It is an open-weight mixture-of-experts model with 23B active / 428B total parameters.
 
@@ -4945,11 +4946,11 @@ A balanced model in the Ministral 3 family, Ministral 3 8B is a powerful, effici
 - **Provider**: mistralai
 - **Context**: 1.04858M (1,048,576) tok / max出力 262,144 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.084/1M · 出力 $0.24/1M · キャッシュ読 $0.01/1M
+- **Pricing**: 入力 $0.168/1M · 出力 $0.48/1M · キャッシュ読 $0.02/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-12-17
 - **HF**: `mistralai/NemoChonk-Flash-422B-A24B-Preview`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, top_p, stop, frequency_penalty, presence_penalty, seed, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, top_p, stop, frequency_penalty, presence_penalty, seed, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls
 
 Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window with up to 256K output tokens, and supports tool calling and structured outputs.
 
@@ -4959,11 +4960,11 @@ Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) mo
 - **Provider**: mistralai
 - **Context**: 1.04858M (1,048,576) tok / max出力 262,144 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.042/1M · 出力 $0.12/1M · キャッシュ読 $0.005/1M
+- **Pricing**: 入力 $0.084/1M · 出力 $0.24/1M · キャッシュ読 $0.01/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-12-17
 - **HF**: `mistralai/NemoChonk-Nano-95B-A7B-Preview`
-- **対応パラメータ**: reasoning, include_reasoning, max_tokens, top_p, stop, frequency_penalty, presence_penalty, seed, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs
+- **対応パラメータ**: reasoning, include_reasoning, max_tokens, top_p, stop, frequency_penalty, presence_penalty, seed, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls
 
 Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a 1M-token context window with up to 256K output tokens, and supports tool calling and structured outputs.
 
@@ -5026,7 +5027,7 @@ Mistral Large 4 is a frontier multimodal (text and image input) model from Mistr
 - **Provider**: mistralai
 - **Context**: 262K (262,144) tok / max出力 262,144 tok
 - **Modality**: text+image+file->text  (in: text,image,file → out: text)
-- **Pricing**: 入力 $1.50/1M · 出力 $7.50/1M
+- **Pricing**: 入力 $1.50/1M · 出力 $7.50/1M · キャッシュ読 $0.15/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-04-30
 - **HF**: `mistralai/Mistral-Medium-3.5-128B`
@@ -5040,7 +5041,7 @@ Mistral Medium 3.5 is a dense 128B instruction-following model from Mistral AI. 
 - **Provider**: mistralai
 - **Context**: 262K (262,144) tok / max出力 262,144 tok
 - **Modality**: text+image+file->text  (in: text,image,file → out: text)
-- **Pricing**: 入力 $0.75/1M · 出力 $3.75/1M
+- **Pricing**: 入力 $0.75/1M · 出力 $3.75/1M · キャッシュ読 $0.075/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, Seed固定
 - **登録日**: 2026-04-30
 - **HF**: `mistralai/Mistral-Medium-3.5-128B`
@@ -9472,6 +9473,24 @@ It is the successor to Span-01.
 
 Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.
 
+### ▎river（1）
+
+#### River: River-1 Base
+
+- **ID**: `river/river-1-base`
+- **Provider**: river
+- **Context**: 1.04858M (1,048,576) tok / max出力 131,072 tok
+- **Modality**: text->text  (in: text → out: text)
+- **Pricing**: 入力 $0.5/1M · 出力 $2.50/1M · キャッシュ読 $0.05/1M
+- **Capabilities**: Seed固定
+- **登録日**: 2027-01-01
+- **HF**: `riverai-org/River-1-Base`
+- **対応パラメータ**: temperature, top_p, top_k, seed, max_tokens, stop
+
+River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow system prompts sent in the usual chat format. Prompt it with the beginning of the document you want completed (for example a function signature, or a few worked examples), and set `max_tokens` or a `stop` sequence, because it rarely stops on its own.
+
+River-1 Base is a 2.66T-parameter Mixture-of-Experts model from River AI with 52.8B active parameters per token, a native 1M-token context window, trained on 15.42T tokens. Weights are open under the River Open Model License.
+
 ### ▎runway（2）
 
 #### Runway: Aleph 2.0
@@ -10304,7 +10323,7 @@ Jev 1.16 is a System One decision model from TypeSafe. It answers multiple quest
 
 TypeSafe guarantees support through at least December 16, 2028 under its [LTSafe policy](https://docs.typesafe.ai/models#long-term-support).
 
-### ▎upstage（5）
+### ▎upstage（6）
 
 #### Upstage: Solar Decide
 
@@ -10342,6 +10361,21 @@ It is tuned for consistently fast response times in routing, classification, and
 - **対応パラメータ**: reasoning, include_reasoning, temperature, max_tokens, top_p, frequency_penalty, presence_penalty, parallel_tool_calls, response_format, tools, tool_choice, structured_outputs
 
 Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step up from Solar Mini 4 in agentic performance, aimed at agentic use cases where response speed and cost matter.
+
+When using BYOK with ZDR enforcement, the Console API key must belong to a ZDR-enabled Upstage organization. Contact Upstage to enable ZDR on your org.
+
+#### Upstage: Solar Mini 4
+
+- **ID**: `upstage/solar-mini4`
+- **Provider**: upstage
+- **Context**: 524K (524,288) tok / max出力 131,072 tok
+- **Modality**: text->text  (in: text → out: text)
+- **Pricing**: 入力 $0.05/1M · 出力 $0.2/1M · キャッシュ読 $0.005/1M
+- **Capabilities**: Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力
+- **登録日**: 2026-09-23
+- **対応パラメータ**: reasoning, include_reasoning, temperature, max_tokens, top_p, frequency_penalty, presence_penalty, response_format, structured_outputs
+
+Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response speed and cost matter, with fluent Korean alongside strong English and Japanese, and support for long-context workloads.
 
 When using BYOK with ZDR enforcement, the Console API key must belong to a ZDR-enabled Upstage organization. Contact Upstage to enable ZDR on your org.
 
@@ -11074,12 +11108,12 @@ This model always redirects to the latest model in the Claude Sonnet family.
 
 - **ID**: `~deepseek/deepseek-flash-latest`
 - **Provider**: ~deepseek
-- **Context**: 1.04858M (1,048,576) tok / max出力 393,216 tok
+- **Context**: 1.04858M (1,048,576) tok / max出力 1,048,576 tok
 - **Modality**: text+image->text  (in: text,image → out: text)
-- **Pricing**: 入力 $0.0225/1M · 出力 $0.09/1M · キャッシュ読 $0.0004/1M
+- **Pricing**: 入力 $0.03/1M · 出力 $0.19/1M · キャッシュ読 $0.01/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-09-14
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, reasoning_effort, stop, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, frequency_penalty, presence_penalty, seed, parallel_tool_calls, repetition_penalty, logit_bias, top_k, strict_tool_schemas, min_p, max_completion_tokens
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, frequency_penalty, presence_penalty, stop, seed, max_tokens, response_format, structured_outputs, tools, tool_choice, logprobs, top_logprobs, parallel_tool_calls, repetition_penalty, logit_bias, top_k, strict_tool_schemas, min_p, reasoning_effort, max_completion_tokens
 
 This model always redirects to the latest model in the DeepSeek Flash family.
 
@@ -11105,7 +11139,7 @@ This model always redirects to the latest model in the DeepSeek Flash family.
 - **Pricing**: 入力 $0.5795/1M · 出力 $1.74/1M · キャッシュ読 $0.0184/1M
 - **Capabilities**: Function calling, Tool choice, Structured outputs(JSONスキーマ), JSON mode, Reasoning(思考), Reasoning出力, logprobs, Seed固定
 - **登録日**: 2026-09-14
-- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, stop, response_format, structured_outputs, tools, tool_choice, frequency_penalty, presence_penalty, logprobs, top_logprobs, top_k, min_p, repetition_penalty, seed, logit_bias, parallel_tool_calls
+- **対応パラメータ**: reasoning, include_reasoning, temperature, top_p, max_tokens, stop, response_format, structured_outputs, tools, tool_choice, seed, presence_penalty, top_k, frequency_penalty, parallel_tool_calls, logprobs, top_logprobs, min_p, repetition_penalty, logit_bias
 
 This model always redirects to the latest model in the DeepSeek Pro family.
 
